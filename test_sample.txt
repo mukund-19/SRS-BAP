@@ -1,0 +1,116 @@
+This is a sample FRS (Functional Requirements Specification) document for testing the SRS generator pipeline.
+
+Page 1: User Information
+Section 1: Basic Details
+
+Field 1: Full Name
+Type: text
+Mandatory: Yes
+Grid: 12
+Max Length: 100
+Validation: Only alphabets and spaces allowed
+Pattern: ^[a-zA-Z\s]+$
+Help Text: Enter your full legal name as per government records
+
+Field 2: Email Address
+Type: email
+Mandatory: Yes
+Grid: 6
+Validation: Valid email format required
+Help Text: Enter a valid email address for communication
+
+Field 3: Phone Number
+Type: tel
+Mandatory: Yes
+Grid: 6
+Pattern: ^[0-9]{10}$
+Validation: Must be 10 digits
+Help Text: Enter 10-digit mobile number without country code
+
+Field 4: Date of Birth
+Type: date
+Mandatory: Yes
+Grid: 6
+Validation: Age must be at least 18 years
+Readonly: No
+Source: NA
+
+Section 2: Address Information
+
+Field 5: Address Line 1
+Type: text
+Mandatory: Yes
+Grid: 12
+Max Length: 200
+Help Text: Enter your house/flat number and street name
+
+Field 6: State
+Type: select
+Mandatory: Yes
+Grid: 6
+Source: MASTER: STATE_MASTER|state_name
+Options:
+- Andhra Pradesh
+- Karnataka
+- Maharashtra
+- Tamil Nadu
+- West Bengal
+
+Field 7: District
+Type: select
+Mandatory: Conditional
+Grid: 6
+Source: MASTER: DISTRICT_MASTER|district_name
+Condition: Show only if State is selected
+Help Text: Select your district
+
+Field 8: PIN Code
+Type: number
+Mandatory: Yes
+Grid: 6
+Pattern: ^[0-9]{6}$
+Validation: Must be 6 digits
+Default: None
+
+Page 2: Application Details
+Section 1: Application Type
+
+Field 9: Application Category
+Type: radio
+Mandatory: Yes
+Grid: 12
+Options:
+- New Application | new_application
+- Renewal | renewal
+- Modification | modification
+
+Field 10: Supporting Documents
+Type: file
+Mandatory: Yes
+Grid: 12
+Validation: PDF or JPEG only, max 5MB
+Help Text: Upload identity proof and address proof
+
+Field 11: Declaration
+Type: checkbox
+Mandatory: Yes
+Grid: 12
+Default: No
+Help Text: I hereby declare that the information provided is true and accurate
+
+Appendix A: Global Business Rules
+1. All mandatory fields must be filled before submission
+2. Email verification required before final submission
+3. Documents must be uploaded in specified format
+
+Appendix B: Application Status Flow
+New -> Under Review -> Approved/Rejected
+
+Appendix C: Document Upload Format
+Supported formats: PDF, JPEG, PNG
+Maximum file size: 5MB per document
+
+Appendix D: SRS Authoring Guide
+Follow CAF red template specifications
+Maintain consistent field naming conventions
+Use snake_case for all option values
