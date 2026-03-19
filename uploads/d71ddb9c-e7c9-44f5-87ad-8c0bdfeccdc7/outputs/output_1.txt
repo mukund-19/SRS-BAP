@@ -1,0 +1,97 @@
+PAGE|1|CAF Form
+SECTION|8.1|Company Details
+NOTE|Not specified in source
+
+FIELD|8.1.1
+NAME|Company_Name
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|255
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: COMPANY_DTLS|COMPANY_NAME
+
+FIELD|8.1.2
+NAME|Company_Type
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: COMPANY_TYPE|TYPE_ID
+OPTIONS|Private Limited|private_limited
+OPTIONS|Public Limited|public_limited
+OPTIONS|Partnership|partnership
+OPTIONS|Proprietorship|proprietorship
+
+SECTION|8.2|Authorized and Promoter details
+NOTE|Not specified in source
+
+FIELD|8.2.1
+NAME|Promoter_Name
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|100
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: PROMOTER_DTLS|PROMOTER_NAME
+
+FIELD|8.2.2
+NAME|Promoter_Email
+TYPE|email
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|100
+PATTERN|[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}
+VALIDATION|Must be a valid email format
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: PROMOTER_DTLS|EMAIL
+
+SECTION|8.3|Proposed Project Details
+NOTE|Not specified in source
+
+FIELD|8.3.1
+NAME|Project_Location_District
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: DISTRICT_MASTER|DISTRICT_NAME
+
+SECTION|8.7|Supporting Documents
+NOTE|Not specified in source
+
+FIELD|8.7.1
+NAME|Upload_Documents
+TYPE|file
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|PDF, JPG, PNG only; Max size 5MB
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+SECTION RULES|
+RULE|All fields marked mandatory must be completed before submission.
+RULE|Documents must be uploaded in the specified formats defined in Appendix C.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

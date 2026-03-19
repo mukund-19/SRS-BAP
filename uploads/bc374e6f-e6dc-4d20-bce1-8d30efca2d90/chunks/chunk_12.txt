@@ -1,0 +1,75 @@
+t e Dropdown Master Yes Will auto fetch from CIN API if the
+“Constitution of the Establishment” Is
+& Text ► Public Limited Company
+Field ► Private Limited Company
+► One person Company
+► Section 8 Company
+► LLP
+For remaining user will select from drop
+down list
+LGD - Local Government Directory,
+Government of India
+Will be a cascading field and will show list
+of states mapped with India (Applicable
+only for India) else text field
+1D9is. t rict Dropdown Master Yes Will auto fetch from CIN API if the
+“Constitution of the Establishment” Is
+► Public Limited Company
+► Private Limited Company
+► One person Company
+► Section 8 Company
+► LLP
+For remaining user will select from drop
+down list
+Page 22
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Sl. Data field Type Data Mandatory Description
+No. Type
+LGD - Local Government Directory,
+Government of India
+Will be a cascading field and will show list
+of Districts mapped with districts
+2T0a.l u k Dropdown Master Yes LGD - Local Government Directory,
+Government of India
+Will be a cascading field and will show list
+of Taluk mapped with districts
+2C1it.y Textbox Varchar Yes 50 Characters only. No special
+characters
+2P2in. / Zip Code Textbox Number Yes 10 Characters only. No special
+characters
+2S3td. Code Textbox Numeric No
+2P4h.o ne Textbox Numeric No
+Number
+2C5o.u ntry Code Dropdown Numeric Yes Country Codes List - ISO ALPHA-2, ISO
+ALPHA-3 and Numerical Country Codes -
+Nations Online Project
+On selection of Country code system will
+show Country Name also
+2M6o. b ile Textbox Numeric Yes 15 characters only. No special characters
+Store encrypted and ensure two-factor
+authentication (2FA) for access to
+sensitive information IT Act 2000, Data
+Privacy Guidelines
+2E7m. a il Textbox email Yes Check for "@": Ensure there is exactly
+one "@" symbol.
+Validate the Local Part: Ensure it follows
+the rules above.
+Validate the Domain: Ensure it ends with
+a valid top-level domain and has no
+invalid characters.
+Store as encrypted, ensure that email is
+not exposed without investor’s consent as
+per IT Act 2000, DPIIT Guidelines
+2C8o.r r esponden Checkbox Yes/No No If this field is checked, the corporate
+ce Address address will be copied to the
+and Corporate Correspondence Address, or a flag will
+Office Address be set to indicate that the two addresses
+is Same are the same
+Page 23
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Sl. Data field Type Data Mandatory Description
+No.

@@ -1,0 +1,178 @@
+PAGE|29|CAF Approval Processing
+SECTION|1|MD Action: Pull to Login
+FIELD|101
+NAME|pull_to_login_action
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Pull to Login|pull_to_login
+FIELD|102
+NAME|md_file_noting
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+FIELD|103
+NAME|md_executive_summary
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+SECTION|2|MD Action: Approve CAF Edit
+FIELD|201
+NAME|caf_edit_approval_status
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Approve|approve
+OPTIONS|Assign to Nodal Officer|assign_to_nodal_officer
+FIELD|202
+NAME|edit_justification
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|1000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+CONDITION|Required if edit_justification is insufficient
+
+SECTION|3|MD Action: Approve Application Withdrawal
+FIELD|301
+NAME|withdrawal_approval_status
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Approve|approve
+OPTIONS|Reject|reject
+FIELD|302
+NAME|upload_order_copy
+TYPE|file
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|File type: PDF
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+CONDITION|Required if withdrawal_approval_status == 'approve'
+
+SECTION|4|MD Action: Process Offline
+FIELD|401
+NAME|offline_process_remarks
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|1000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+FIELD|402
+NAME|download_offline_pdf
+TYPE|text
+MANDATORY|Auto Populated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|Yes
+SOURCE|STATIC
+FIELD|403
+NAME|upload_gov_order_ratification
+TYPE|file
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|File type: PDF
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+FIELD|404
+NAME|allotment_details
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|1000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+SECTION|5|MD Action: Approve Onboarding
+FIELD|501
+NAME|onboarding_approval_status
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Approve|approve
+OPTIONS|Approve for Edit|approve_for_edit
+CONDITION|If 'Approve for Edit' selected, application status updates to 'sent_to_investor'
+
+SECTION|6|MD Action: Approve for Meeting
+FIELD|601
+NAME|submit_for_meeting
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Approve for Meeting|approve_for_meeting
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|All MD actions require active session and CAF status check against timeline.
+
+APPENDIX|B|APPLICATION STATUS FLOW
+RULE|CAF moves from 'Pending' to 'Approved' or 'Sent for Revision' based on MD input.
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+RULE|Only PDF files are permitted for Order Copies and Government Orders.
+
+APPENDIX|D|SRS AUTHORING GUIDE
+RULE|All fields map to MD portal interface under the Single Window System.

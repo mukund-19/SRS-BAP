@@ -1,0 +1,85 @@
+Functional Specification
+for CAF Approval
+SCRB/PCW/PC IT V2/FSD/04
+KUM single window system (SWS)– Phase 1
+Prepared for
+Karnataka Udyog Mitra. Govt of Karnataka
+3/9/2026
+Version 1.0 Draft
+Prepared by
+Microsoft – Industry Solution Delivery
+Contributors
+Microsoft Partner
+Hanzan George P A
+
+Revision and Signoff Sheet
+Change Record
+Date Author Version Change Reference
+05-Oct-2024 0.1 Initial draft for review/discussion
+Reviewers
+Name Version Approved Position Date
+Microsoft Project Manager 18th Oct 2024
+ii
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0,
+
+Table of Content
+1. List of Features and User Stories in Scope ............................................................... 7
+2. References ....................................................................................................... 10
+3. Solution Requirements ..................................................................................... 11
+3.1. Business Requirements ............................................................................................. 11
+3.2. User Requirements .................................................................................................... 13
+3.3. Use cases and Usage Scenarios ............................................................................... 15
+CAF Form ...................................................................................................... 16
+Amendments ...................................................... Error! Bookmark not defined.
+Amendments Workflow ....................................... Error! Bookmark not defined.
+Application Edit .................................................. Error! Bookmark not defined.
+Business User Dashboard ................................... Error! Bookmark not defined.
+Application View ................................................. Error! Bookmark not defined.
+Managing Director (MD) Application Processing .. Error! Bookmark not defined.
+Deputy Director (DD) Application Processing....... Error! Bookmark not defined.
+Joint Director (JD) Application Processing ........... Error! Bookmark not defined.
+Meeting Creation ........................................... Error! Bookmark not defined.
+Application Processing in LAC ....................... Error! Bookmark not defined.
+Application Processing in SLSWCC/HLSWCC Error! Bookmark not defined.
+District Level Workflow .................................. Error! Bookmark not defined.
+Application Withdraw/Cancel ......................... Error! Bookmark not defined.
+Ratification .................................................... Error! Bookmark not defined.
+Appeal .......................................................... Error! Bookmark not defined.
+4. Usability Requirements....................................... Error! Bookmark not defined.
+5. Solution design and other requirements ............. Error! Bookmark not defined.
+6. Assumptions ....................................................... Error! Bookmark not defined.
+7. Dependencies .................................................... Error! Bookmark not defined.
+8. UX Wireframes ................................................... Error! Bookmark not defined.
+8.1. Company Details .......................................................... Error! Bookmark not defined.
+8.2. Authorized and Promoter details. .................................. Error! Bookmark not defined.
+8.3. Proposed Project Details............................................... Error! Bookmark not defined.
+8.4. Project Finance ............................................................. Error! Bookmark not defined.
+iii
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0,
+
+8.5. Project Requirement ..................................................... Error! Bookmark not defined.
+8.6. Assistance Details......................................................... Error! Bookmark not defined.
+8.7. Supporting Documents ................................................. Error! Bookmark not defined.
+8.8. Payment ....................................................................... Error! Bookmark not defined.
+8.9. Application Signing ....................................................... Error! Bookmark not defined.
+8.10. Summary ............................................................... Error! Bookmark not defined.
+8.11. Amendment- Application Listing for Investor .......... Error! Bookmark not defined.
+8.12. Status Update Screen ............................................ Error! Bookmark not defined.
+8.13. Extension of Time .................................................. Error! Bookmark not defined.
+8.14. Additional Water Requirement and Power Requirement ....... Error! Bookmark not
+defined.
+8.15. Change of Constitution .......................................... Error! Bookmark not defined.
+8.16. Change of Company Name .................................... Error! Bookmark not defined.
+8.17. Additional Land Requirements ............................... Error! Bookmark not defined.
+8.18. Change in Investment ............................................ Error! Bookmark not defined.
+8.19. Corrigendum in GO ................................................ Error! Bookmark not defined.
+8.20. Other Amendments ................................................ Error! Bookmark not defined.
+8.21. Amendments Workflow .......................................... Error! Bookmark not defined.
+8.22. Application Edit ...................................................... Error! Bookmark not defined.
+8.23. Business User Dashboard ..................................... Error! Bookmark not defined.
+8.24. Application View .................................................... Error! Bookmark not defined.
+8.25. MD Application Processing- Allocate to Nodal Officer ........... Error! Bookmark not
+defined.
+8.26. Approval of query raised by the DD ....................... Error! Bookmark not defined.
+8.27. Pull to Login ........................................................... Error! Bookmark not defined.
+8.28. Create Meeting ...................................................... Error!

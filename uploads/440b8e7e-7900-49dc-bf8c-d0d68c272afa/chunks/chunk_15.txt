@@ -1,0 +1,96 @@
+of Karnataka
+• For applications with the status “Allocated” the MD can perform the
+following actions:
+o List View:
+▪ “View CAF Application”
+▪ “Cancel Application”
+▪ “Pull to login”
+▪ “Process Offline”
+o Detailed View:
+▪ “Cancel Application”
+• For applications with the status “Approved” the MD can perform the
+following actions:
+o List View:
+▪ “View CAF Application”
+▪ “Cancel Application”
+o Detailed View:
+▪ “Cancel Application”
+• For applications with the status “Pending with Me” the MD can
+perform the following actions:
+o List View:
+▪ “View CAF Application”
+▪ “Pull to login”
+▪ “Process Offline”
+o Detailed View:
+▪ “Cancel Application”
+▪ “Pull to login”
+If the CAF Application is forwarded by the JD, the MD can perform
+the following actions
+o List View:
+▪ “View CAF Application”
+▪ “Process Offline”
+o Detailed View:
+▪ “Pull to login”
+▪ “Approve for Meeting”
+• For applications with the status “Pending with JD”,” Pending with
+DD” the MD can perform the following actions:
+o List View:
+▪ “View CAF Application”
+▪ “Pull to login”
+▪ “Process Offline”
+o Detailed View:
+▪ “Pull to login”
+• For applications with the status “Pending with Investor”,
+”Rejected” the MD can perform the following actions:
+o List View:
+▪ “View CAF Application”
+o Detailed View:
+Page 27
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+▪ None
+• For applications with the status “Processing Offline” the MD can
+perform the following actions:
+o List View:
+▪ “Download PDF”
+▪ “View Application”
+o Detailed View:
+▪ “Add to Meeting”
+• For applications with the status “Edit Requested” the MD can
+perform the following actions:
+o List View:
+▪ “View Application”
+o Detailed View:
+▪ “Allocated to Nodal Officer”
+▪ “Approve Edit Request”
+▪ “Pull to Login”
+• For applications with the status “Withdrawal Requested” the MD
+can perform the following actions:
+o List View:
+▪ “View Application”
+o Detailed View:
+▪ “Allocated to Nodal Officer”
+▪ “Approve Edit Request”
+▪ “Pull to Login”
+• In case it is an Application Onboarding the MD can perform the
+following actions:
+o List View:
+▪ “View Application”
+o Detailed View:
+▪ “Approve Onboarding”
+▪ “Approve Edit”
+There can be multiple scenarios of MD login as:
+► View CAF
+• The MD selects the view icon next to the CAF to access the
+application details along with the application timeline.
+► Allocate to Nodal Officer
+• The MD selects the process icon next to the CAF to review the
+application details along with its timeline.
+• The MD assigns the application to a nodal officer by choosing
+“Allocate to Nodal Officer” and specifying the name of the “Nodal
+Officer.”
+Page 28
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt.

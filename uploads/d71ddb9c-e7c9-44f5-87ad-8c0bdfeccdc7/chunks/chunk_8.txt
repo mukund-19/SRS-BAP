@@ -1,0 +1,50 @@
+► The investor will click on the “Company Details” tab to open the Company
+Details form
+► The investor will fill the form and click on “Save and Next”
+► The investor will be redirected to “Authorized Signatory and Promoter
+Details” form
+► The investor will fill the form and click on “Save and Next”
+► The investor will be redirected to “Proposed Project Details ” form
+► The investor will fill the form and click on “Save and Next”
+► The investor will be redirected to “Project Finance ”e form
+► The investor will fill the form and click on “Save and Next”
+► The investor will be redirected to “Project Requirement form
+► The investor will fill the form and click on “Save and Next”
+► The investor will be redirected to “Assistance ” form
+► The investor will fill the form and click on “Save and Next”
+► The investor will be redirected to “Supporting Documents ” form
+► The investor will fill the form and click on “Save and Next”
+► The investor will be redirected to “Payment ” form
+► Investor will make the prescribed payment online through payment
+gateways and will get payment confirmation
+► The investor will then click on “Save and Next”
+► The investor will be redirected to “Application Signing ” form
+► The investor will then click on “Save and Next”
+► The investor will then be redirected to “Summary” form to review that all
+sections have been covered and completed
+Page 16
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+► Investor will then click on “Submit” button to submit the filled CAF for
+further processing
+► Upon successful submission of the application, a unique CAF application
+number will be generated in the format “PAN No + 4 Digit Sub District
+LGD code + 2 Digit Sequence No + 1 Alpha value for Activity (M-
+Manufacturing, S- Service )”
+► The investor will be able to request a CAF edit for a previously submitted
+application, provided it has not yet been processed by the MD and a valid
+justification is provided.
+► The Investor will be able to withdraw an already approved CAF by giving
+proper justification
+Alternate Flow ► NA
+Business Rule / ► Any industrial unit seeking secondary clearances through the Single
+Validations Window portal must first obtain CAF approval.
+► Existing offline industrial units in Karnataka applying for expansion,
+diversification, or modernization through the Single Window portal will be
+required to obtain CAF approval as a prerequisite.
+► Each industrial unit will receive a unique CAF ID, and all clearances
+obtained after the CAF module goes live will be linked to this ID.
+► Before filling out the CAF, the system will verify if the investor's DSC is
+registered. If not, the investor will be redirected to the DSC registration
+page.

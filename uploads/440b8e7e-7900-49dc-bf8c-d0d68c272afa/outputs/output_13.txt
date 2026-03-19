@@ -1,0 +1,179 @@
+PAGE|24|Correspondence Address
+SECTION|1|Correspondence Address Details
+
+FIELD|2A9d
+NAME|Address Line 1
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|300
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|3A0d
+NAME|Address Line 2
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|300
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|3C1o
+NAME|Country
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ISO ALPHA-2, ISO ALPHA-3 and Numerical Country Codes - Nations Online Project
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: Country_Codes|country_name
+
+FIELD|3S2ta
+NAME|State
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|LGD - Local Government Directory, Government of India
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: LGD|state_name
+CONDITION|Cascading field; show list of states mapped with India (Applicable only if Country is India), else text field.
+
+FIELD|3D3is
+NAME|District
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|LGD - Local Government Directory, Government of India
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: LGD|district_name
+CONDITION|Cascading field; show list of Districts mapped with selected State.
+
+FIELD|3T4a
+NAME|Taluk
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|LGD - Local Government Directory, Government of India
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: LGD|taluk_name
+CONDITION|Cascading field; show list of Taluk mapped with selected District.
+
+FIELD|3C5it
+NAME|City
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|50
+PATTERN|[A-Za-z0-9\s]+
+VALIDATION|No special characters
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|3P6in
+NAME|Pin / Zip Code
+TYPE|number
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|10
+PATTERN|[0-9]{1,10}
+VALIDATION|No special characters
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|3S7td
+NAME|STD Code
+TYPE|text
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|3P8h
+NAME|Phone
+TYPE|tel
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|3C9o
+NAME|Country Code
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ISO ALPHA-2, ISO ALPHA-3 and Numerical Country Codes - Nations Online Project
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: Country_Codes|country_code
+CONDITION|On selection of Country code system will show Country Name also.
+
+FIELD|4M0o
+NAME|Mobile
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|15
+PATTERN|[0-9]{1,15}
+VALIDATION|No special characters
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+HELP_TEXT|Store encrypted and ensure two-factor authentication (2FA) for access to sensitive information as per IT Act 2000, Data Privacy Guidelines.
+
+FIELD|4E1m
+NAME|Email
+TYPE|email
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}
+VALIDATION|Must contain one @ symbol; validate domain/top-level domain.
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+HELP_TEXT|Store as encrypted, ensure that email is not exposed without investor’s consent as per IT Act 2000, DPIIT Guidelines.
+
+FIELD|42
+NAME|Submit Your Application
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|In case checkbox for Correspondence Address is unchecked, user will be prompted to enter details in Correspondence Address section.

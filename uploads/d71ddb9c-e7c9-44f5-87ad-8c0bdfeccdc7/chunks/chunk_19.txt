@@ -1,0 +1,47 @@
+o FAR and plot coverage as per LPA Regulations
+o Justification on extent of land for the proposed project
+o category of the Entrepreneur
+o Net worth of the Company
+o Net worth of Promoters (Total of all promoters in case of more
+than one promoter)
+o Background of the Company
+o Background of the Promoters
+o Executive Summary
+• Selects “Revert to Nodal Officer”
+• Signs the Application
+• Clicks Submit
+• Application lands in the dashboard of Nodal Officer
+Alternate Flow None
+Business Rule / ► If the total proposed investment is greater than 15Cr or the value of
+Validations “Tumakuru Machine Tool Park” is “Yes” then the application will follow
+the State Level Approval Flow
+► Proceeding generated for individual CAF application will be used to
+generate the GO for the meeting
+► If the land requirement in “State Level Approval” is more than 10 Acres or
+if the source of land is KIADB and the land requirement is more than 2
+Acres the CAF Application must be placed in LAC Meeting
+► If the total proposed investment is more than 15Cr and up to 500Cr the
+CAF Application will be placed in SLSWCC
+► If the investment is more than 500Cr the CAF application will be placed in
+HLSWCC
+Page 33
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+► In case the “Query Notification” raised by the Nodal officer is approved by
+the MD the Query will land in the dashboard of the investor
+Exceptions / Alerts Subject: Notification of Committee Decision on Your CAF Application
+Attachment: Proceeding copy
+Dear [Investor's Name],
+We hope this email finds you well.
+This is to inform you that the committee has reviewed your CAF
+application submitted on [CAF Submission Date]. After careful
+consideration, we are pleased to inform you that the decision has
+been made as follows:
+Committee Decision: [Approved/Rejected]
+Decision Date: [Decision Date]
+Meeting Details: [Committee Name], [Meeting Date]
+You can now track the status of your CAF application and proceed
+accordingly. If you have any further queries or need additional
+clarification, please do not hesitate to contact us.
+Thank you for your patience throughout this process.

@@ -1,0 +1,78 @@
+Type
+In case box is un checked user will
+prompted to enter details in
+Correspondence Address section
+Correspondence Address
+2A9d.d ress Line Textbox Varchar Yes Should not be more than 300 characters
+1
+3A0d.d ress Line Textbox Varchar Yes Should not be more than 300 characters
+2
+3C1o.u ntry Dropdown Master Yes Country Codes List - ISO ALPHA-2, ISO
+ALPHA-3 and Numerical Country Codes -
+Nations Online Project
+3S2ta. t e Dropdown Master Yes LGD - Local Government Directory,
+Government of India
+Will be a cascading field and will show list
+of states mapped with India (Applicable
+only for India) else text field
+3D3is. t rict Dropdown Master Yes LGD - Local Government Directory,
+Government of India
+Will be a cascading field and will show list
+of Districts mapped with districts
+3T4a.l u k Dropdown Master Yes LGD - Local Government Directory,
+Government of India
+Will be a cascading field and will show list
+of Taluk mapped with districts
+3C5it.y Textbox Varchar Yes 50 Characters only. No special
+characters
+3P6in. / Zip Code Textbox Number Yes 10 Characters only. No special
+characters
+3S7td. Code Textbox Varchar No
+3P8h.o ne Textbox Varchar No
+Number
+3C9o.u ntry Code Dropdown Varchar Yes Country Codes List - ISO ALPHA-2, ISO
+ALPHA-3 and Numerical Country Codes -
+Nations Online Project
+On selection of Country code system will
+show Country Name also
+4M0o. b ile Textbox Varchar Yes 15 characters only. No special characters
+Store encrypted and ensure two-factor
+authentication (2FA) for access to
+sensitive information as per IT Act 2000,
+Data Privacy Guidelines
+Page 24
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Sl. Data field Type Data Mandatory Description
+No. Type
+4E1m. a il Textbox email Yes Check for "@": Ensure there is exactly
+one "@" symbol.
+Validate the Local Part: Ensure it follows
+the rules above.
+Validate the Domain: Ensure it ends with
+a valid top-level domain and has no
+invalid characters.
+Store as encrypted, ensure that email is
+not exposed without investor’s consent as
+per IT Act 2000, DPIIT Guidelines
+42. Button Yes
+Submit Your Button
+Application
+Button
+CAF Workflow
+Use Case ID KUM_FSD_CAF_002
+Module Name CAF
+Use Case Name Application Processing by KUM officials
+Primary Usage The main purpose of this use case is to facilitate the processing of CAF
+application by KUM officials, including the Nodal Officer, Joint Director (JD),
+and Managing Director (MD).
+Actors Nodal Officer(DD), Joint Director (JD), Managing Director (MD), KUM
+Pre-Conditions ► Nodal Officer(DD), Joint Director (JD), Managing Director (MD) should
+have logged in
+► A CAF application is submitted by the investor
+Dependencies A CAF application is submitted by the investor
+Trigger The Nodal Officer (DD), Joint Director (JD), and Managing Director (MD) log
+in and are presented with a dashboard that displays the submitted CAF.
+They then click on the process icon.
+Basic Flow ► The MD logs into the system with valid credentials.

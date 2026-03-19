@@ -1,0 +1,71 @@
+# Feature User Story # Description
+1. CAF Form 4.3.1 The investor completes the combined
+application form, and the information provided
+will be used to coordinate various
+departments and services, including
+expansion, diversification, and modernization
+2. CAF Workflow 4.3.2 In case the proposed investment is greater
+than 15Cr the CAF application will be
+processed by the state level officials and
+committee
+3. Amendments 4.3.3 Changes related to correction in the
+application and additional requirements can
+be applied by the investor
+4. Amendments Workflow 4.3.4 Changes, additional requirement requested
+by the investor in the form of amendments is
+processed by the committee in which the CAF
+application was approved earlier
+5. District Level Workflow 4.3.5 In case the proposed investment is less than
+15Cr the application will be processed by the
+district level officials and committee
+6. Appeal 4.3.6 In cases where the investor is not satisfied by
+the decision of the committee, the investor
+may appeal to higher committee
+7. Appeal Workflow 4.3.7 The Appeal raised by the investor is
+processed by a higher-level committee
+Page 9
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+3. References
+The contents of this document are based on the following documents/references:
+Ref. No. Name of Document/Document ID Version, Date of Issue
+1 BRD_In_principle_approval_V3.3 V 3.3, 13-Sep-2024
+Page 10
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+4. Solution Requirements
+The requirements are detailed as:
+• Business Requirements – These are generally high-level statements as to what the
+business wants to achieve. They are inclusive of the business goals, objectives and needs
+which describe the solution features.
+• User Requirements – which further describe the business requirements as user features.
+User requirements deal with how a user will interact with a system and what that user
+expects.
+• User Stories – User Requirement is even further granularized as operations that would be
+performed by the user and its results.
+4.1. Business Requirements
+Referenc Business Features
+e# Requirement
+The module includes the following key features and functionalities
+1. Core functions:
+for New and existing Industrial Units
+Combined ► CAF Form
+Application Form ► Allocation to Nodal Officer
+(CAF) Related ► Nodal Officer forward application to Joint Director
+Activities ► Joint Director forward application to Managing Director
+► Managing director approves application for meeting
+► Creation of Meeting
+► Entry of proceedings after application is placed in LAC
+► Entry of proceedings and allotment details after
+application is placed in SLSWCC/HLSWCC
+► Query/Notification Workflow
+► Application Withdrawal
+► Application Cancel
+► District Level Workflow
+► Ratification
+► Application Onboarding
+► Appeal Processing
+The module covers management of following masters:
+2.

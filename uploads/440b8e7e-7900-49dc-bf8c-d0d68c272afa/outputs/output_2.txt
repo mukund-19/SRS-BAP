@@ -1,0 +1,121 @@
+PAGE|6|CAF Application Processing and Approvals
+
+SECTION|8.29|Create Meeting Agenda
+FIELD|8.29.1
+NAME|meeting_date
+TYPE|date
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Date must be future date
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|8.29.2
+NAME|agenda_items
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+SECTION|8.30|Upload GO and Approve the Application
+FIELD|8.30.1
+NAME|government_order_upload
+TYPE|file
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Format: PDF, Max Size: 5MB
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|8.30.2
+NAME|approval_status
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Approved|approved
+OPTIONS|Rejected|rejected
+
+SECTION|8.35|Forward to JD / Query Notification
+FIELD|8.35.1
+NAME|action_taken
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Forward to JD|forward_to_jd
+OPTIONS|Raise Query|raise_query
+
+CONDITION|If action_taken == raise_query then show field 8.36.1
+
+SECTION|8.36|Requesting Approval to Raise Query
+FIELD|8.36.1
+NAME|query_description
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|1000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+SECTION|8.39|Appeal
+FIELD|8.39.1
+NAME|appeal_reason
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|1000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|8.39.2
+NAME|supporting_documents
+TYPE|file
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|All approvals must follow the sequence defined in the state industrial policy.
+RULE|Offline units obtaining secondary clearances must be validated against existing registration ID.
+
+APPENDIX|B|APPLICATION STATUS FLOW
+RULE|Draft -> Submitted -> Pending Review -> Under Process -> Approved/Rejected.
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+RULE|Only PDF, JPEG, and PNG formats are permitted for application documents.
+
+APPENDIX|D|SRS AUTHORING GUIDE
+RULE|All fields must maintain snake_case for internal database mapping.

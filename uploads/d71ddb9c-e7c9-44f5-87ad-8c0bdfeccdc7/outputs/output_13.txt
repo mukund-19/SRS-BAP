@@ -1,0 +1,46 @@
+PAGE|24|Correspondence Address
+
+SECTION|1|Correspondence Address Details
+
+FIELD|2A9d|Address Line 1|text|Yes|12|300|NA|NA|NA|No|NA
+FIELD|3A0d|Address Line 2|text|Yes|12|300|NA|NA|NA|No|NA
+FIELD|3C1o|Country|select|Yes|6|NA|NA|NA|NA|No|MASTER: Country_List|India|india|Others|others
+CONDITION|If un-checked in previous section, prompt entry in Correspondence Address section
+
+FIELD|3S2ta|State|select|Yes|6|NA|NA|NA|NA|No|MASTER: LGD_State_List
+CONDITION|Cascading: Based on Country = India. If Country != India, field type converts to text.
+
+FIELD|3D3is|District|select|Yes|6|NA|NA|NA|NA|No|MASTER: LGD_District_List
+CONDITION|Cascading: Based on State selection.
+
+FIELD|3T4a|Taluk|select|Yes|6|NA|NA|NA|NA|No|MASTER: LGD_Taluk_List
+CONDITION|Cascading: Based on District selection.
+
+FIELD|3C5it|City|text|Yes|6|50|[a-zA-Z0-9\s]*|NA|NA|No|NA
+FIELD|3P6in|Pin / Zip Code|number|Yes|6|10|NA|NA|NA|No|NA
+FIELD|3S7td|STD Code|text|No|6|NA|NA|NA|NA|No|NA
+FIELD|3P8h|Phone Number|tel|No|6|NA|NA|NA|NA|No|NA
+FIELD|3C9o|Country Code|select|Yes|6|NA|NA|NA|NA|No|MASTER: Country_Code_List
+CONDITION|On selection of Country code, system will show Country Name.
+
+FIELD|4M0o|Mobile|text|Yes|6|15|[0-9]*|Data Encryption required|NA|No|NA
+FIELD|4E1m|Email|email|Yes|6|NA|^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$|Check format: Exactly one @ symbol; valid domain|NA|No|NA
+
+FIELD|42|Submit Your Application|text|Yes|6|NA|NA|NA|NA|No|NA
+TYPE|button
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|Sensitive information (Mobile/Email) must be stored encrypted.
+RULE|2FA required for access to sensitive investor information per IT Act 2000.
+RULE|Email must not be exposed without investor consent per DPIIT Guidelines.
+
+APPENDIX|B|APPLICATION STATUS FLOW
+RULE|CAF Workflow Use Case ID: KUM_FSD_CAF_002.
+RULE|Module: CAF.
+RULE|Process: Application processing by Nodal Officer(DD), Joint Director(JD), and Managing Director(MD).
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+NOTE|Not specified in source.
+
+APPENDIX|D|SRS AUTHORING GUIDE
+NOTE|All fields marked as cascading must be implemented with server-side validation against LGD master data.

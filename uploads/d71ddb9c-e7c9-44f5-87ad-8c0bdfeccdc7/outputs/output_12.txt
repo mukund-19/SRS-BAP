@@ -1,0 +1,160 @@
+PAGE|22|CAF Approval
+SECTION|1|Establishment Location Details
+NOTE|Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+FIELD|19
+NAME|Constitution of the Establishment
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Auto-fetch from CIN API if applicable; else dropdown selection
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: ESTABLISHMENT_MASTERS|constitution_type
+
+OPTIONS|Public Limited Company|public_limited_company
+OPTIONS|Private Limited Company|private_limited_company
+OPTIONS|One person Company|one_person_company
+OPTIONS|Section 8 Company|section_8_company
+OPTIONS|LLP|llp
+
+HELP_TEXT|Will auto fetch from CIN API if applicable, otherwise select from list.
+
+FIELD|1D9
+NAME|District
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Cascading from State; LGD - Local Government Directory
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: LGD|district_name
+
+CONDITION|Cascading based on State selection (Applicable only if Country is India)
+HELP_TEXT|Will be a cascading field and will show list of Districts mapped with State.
+
+FIELD|20
+NAME|Taluk
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Cascading from District; LGD - Local Government Directory
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: LGD|taluk_name
+
+CONDITION|Cascading based on District selection
+HELP_TEXT|Will be a cascading field and will show list of Taluk mapped with districts.
+
+FIELD|21
+NAME|City
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|50
+PATTERN|^[a-zA-Z0-9\s]*$
+VALIDATION|No special characters
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|22
+NAME|Pin / Zip Code
+TYPE|number
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|10
+PATTERN|^\d{1,10}$
+VALIDATION|No special characters
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|23
+NAME|Std Code
+TYPE|number
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|24
+NAME|Phone Number
+TYPE|tel
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|25
+NAME|Country Code
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ISO ALPHA-2, ISO ALPHA-3 and Numerical Country Codes
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: COUNTRY_CODES|code
+
+HELP_TEXT|On selection of Country code system will show Country Name also.
+
+FIELD|26
+NAME|Mobile
+TYPE|tel
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|15
+PATTERN|^\d{1,15}$
+VALIDATION|Store encrypted and ensure 2FA for access as per IT Act 2000
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|27
+NAME|Email
+TYPE|email
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$
+VALIDATION|Validate "@" symbol and top-level domain; Store as encrypted per IT Act 2000
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|28
+NAME|Correspondence Address and Corporate Office Address is Same
+TYPE|checkbox
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+CONDITION|If checked, copy corporate address to correspondence address fields.
+
+RULE|Ensure all encrypted fields comply with IT Act 2000 and DPIIT Guidelines.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

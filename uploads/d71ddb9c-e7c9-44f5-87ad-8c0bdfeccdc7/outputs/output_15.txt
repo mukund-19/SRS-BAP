@@ -1,0 +1,57 @@
+PAGE|27|MD Dashboard Actions
+SECTION|27.1|MD Application Management
+
+FIELD|MD_001
+NAME|CAF_Action_Selector
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|View CAF Application|view_caf_application
+OPTIONS|Cancel Application|cancel_application
+OPTIONS|Pull to login|pull_to_login
+OPTIONS|Process Offline|process_offline
+OPTIONS|Download PDF|download_pdf
+OPTIONS|Add to Meeting|add_to_meeting
+OPTIONS|Allocated to Nodal Officer|allocate_nodal_officer
+OPTIONS|Approve Edit Request|approve_edit_request
+OPTIONS|Approve for Meeting|approve_for_meeting
+OPTIONS|Approve Onboarding|approve_onboarding
+OPTIONS|Approve Edit|approve_edit
+
+CONDITION|IF status==Allocated THEN SHOW (view_caf_application, cancel_application, pull_to_login, process_offline)
+CONDITION|IF status==Approved THEN SHOW (view_caf_application, cancel_application)
+CONDITION|IF status==Pending_with_Me THEN SHOW (view_caf_application, pull_to_login, process_offline, cancel_application, approve_for_meeting)
+CONDITION|IF status==Pending_with_JD OR Pending_with_DD THEN SHOW (view_caf_application, pull_to_login, process_offline)
+CONDITION|IF status==Processing_Offline THEN SHOW (download_pdf, view_application, add_to_meeting)
+CONDITION|IF status==Edit_Requested OR Withdrawal_Requested THEN SHOW (view_application, allocate_nodal_officer, approve_edit_request, pull_to_login)
+CONDITION|IF onboarding_process==True THEN SHOW (view_application, approve_onboarding, approve_edit)
+
+HELP_TEXT|Select action based on current application status and MD privileges.
+
+FIELD|MD_002
+NAME|Nodal_Officer_Assignment
+TYPE|select
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: nodal_officer_table|officer_name
+
+CONDITION|IF CAF_Action_Selector==allocate_nodal_officer THEN SHOW
+
+RULE|MD can only allocate Nodal Officer when status is Edit Requested or Withdrawal Requested.
+RULE|MD actions are restricted based on the application status retrieved from the workflow engine.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

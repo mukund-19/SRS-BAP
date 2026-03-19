@@ -1,0 +1,153 @@
+PAGE|25|MD_Dashboard
+SECTION|1|CAF_Statistics_Cards
+NOTE|The dashboard displays total CAF application counts categorized by processing status.
+
+FIELD|1
+NAME|total_applications
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|0
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_all
+
+FIELD|2
+NAME|allocated_applications
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|0
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_allocated
+
+FIELD|3
+NAME|approved_applications
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|0
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_approved
+
+FIELD|4
+NAME|pending_with_me
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|0
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_pending_md
+
+FIELD|5
+NAME|pending_with_jd
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|0
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_pending_jd
+
+FIELD|6
+NAME|pending_with_dd
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|0
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_pending_dd
+
+FIELD|7
+NAME|pending_with_investor
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|0
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_reverted
+
+PAGE|26|Application_Detail_View
+SECTION|2|Action_Controls
+NOTE|Detailed view contains application processing tabs and MD-specific action controls.
+
+FIELD|8
+NAME|application_tabs
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|application_summary
+READONLY|Yes
+SOURCE|STATIC
+OPTIONS|Application Summary|application_summary
+OPTIONS|Documents|documents
+OPTIONS|File Noting|file_noting
+OPTIONS|Executive Summary|executive_summary
+OPTIONS|Officer Action|officer_action
+
+FIELD|9
+NAME|md_actions_list_view
+TYPE|select
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Condition: status == 'submitted'
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|View CAF Application|view_caf_application
+OPTIONS|Process CAF Application|process_caf_application
+OPTIONS|Pull to login|pull_to_login
+OPTIONS|Process Offline|process_offline
+
+FIELD|10
+NAME|md_actions_detailed_view
+TYPE|select
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Condition: status == 'submitted'
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Pull to Login|pull_to_login
+OPTIONS|Allocate to Nodal Officer|allocate_to_nodal_officer
+
+CONDITION|Field 9 and 10 are visible only when application status is 'Submitted' and user role is 'MD'.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|Applications reverted to investor must be resubmitted to trigger status change.
+RULE|MD actions are restricted based on user role and current application workflow status.
+
+APPENDIX|B|APPLICATION STATUS FLOW
+RULE|Status sequence: Submitted -> Pending with MD -> Allocated -> Pending with Nodal/DD -> Pending with JD -> Approved/Reverted.
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+RULE|Not specified in source.
+
+APPENDIX|D|SRS AUTHORING GUIDE
+RULE|All dashboard cards must refresh on page load or manual refresh trigger.

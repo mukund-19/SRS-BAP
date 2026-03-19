@@ -1,0 +1,64 @@
+► The MD will land on the Dashboard, which showcases the total number
+of CAF applications in the form of card. This includes the following
+categories:
+o Total Applications
+o Allocated
+o Approved
+o Pending with Me
+o Pending with JD
+o Pending with DD
+o Pending with Investor
+► The “Total Application” Card displays the total number of CAF
+applications submitted by various investors. Clicking on it will reveal all
+applications submitted by the investor, regardless of their current status.
+Page 25
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+► The “Allocated” Card indicates the number of CAF applications
+assigned to the Nodal Officer. When clicked, it will display all the CAF
+applications that have been allocated to the Nodal Officer by the
+Managing Director (MD).
+► The “Approved” Card shows the count of CAF applications that have
+been approved in the Committee meetings When clicked, it will display all
+the CAF applications that have been approved in committee meetings
+► The “Pending with Me” Card shows the count of CAF applications that
+have been submitted by investors but remain unallocated by the MD.
+This count will also include the applications forwarded by the Joint
+Director (JD). Clicking on it will list all applications that are currently
+“Pending with MD.”
+► The “Pending with JD” Card represents the number of CAF applications
+that are marked as “Forwarded to JD.” Clicking on this card will display all
+applications that are currently “Pending with JD.”
+► The “Pending with DD” Card indicates the count of CAF applications
+that are labelled as “Allocated to Nodal.” When clicked, it will show all
+applications that are currently “Pending with DD.”
+► The “Pending with Investor” Card reflects the count of CAF
+applications that have the status of “Reverted to Investor.” Clicking on
+this card will list all applications that are currently “Pending with Investor.”
+Action Control Placement:
+List View: Action links will appear on the right side of each application
+listing.
+Detailed View: The Action Dropdown will be located within the "Officer
+Action" tab. The detailed view will consist of the following tabs
+• Application Summary
+• Documents
+• File Noting
+• Executive Summary
+• Officer Action
+The MD will have a range of actions available for applications with different
+statuses, categorized under list view and detailed view as follows:
+• For applications with the status “Submitted,” the MD can perform
+the following actions:
+o List View:
+▪ “View CAF Application”
+▪ “Process CAF Application”
+▪ “Pull to login”
+▪ “Process Offline”
+o Detailed View:
+▪ “Pull to Login”
+▪ “Allocate to Nodal Officer”
+Page 26
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt.

@@ -1,0 +1,127 @@
+PAGE|33|CAF Application Details and Submission
+SECTION|1|Project Specifications and Entrepreneur Details
+NOTE|The following fields capture the core technical and financial details for the Common Application Form.
+
+FIELD|1
+NAME|far_plot_coverage
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|250
+PATTERN|NA
+VALIDATION|Must comply with LPA Regulations
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|2
+NAME|land_justification
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|1000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|3
+NAME|entrepreneur_category
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: entrepreneur_master|category_name
+
+FIELD|4
+NAME|company_net_worth
+TYPE|number
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|20
+PATTERN|^[0-9]+(\.[0-9]{1,2})?$
+VALIDATION|Must be a positive numeric value
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|5
+NAME|promoters_net_worth
+TYPE|number
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|20
+PATTERN|^[0-9]+(\.[0-9]{1,2})?$
+VALIDATION|Total of all promoters
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|6
+NAME|company_background
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|7
+NAME|promoter_background
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|8
+NAME|executive_summary
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|3000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+SECTION|2|Submission Actions
+FIELD|9
+NAME|application_action
+TYPE|radio
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+OPTIONS|Revert to Nodal Officer|revert_to_nodal_officer
+OPTIONS|Sign Application|sign_application
+OPTIONS|Submit|submit
+
+RULE|If the total proposed investment is greater than 15Cr or the value of “Tumakuru Machine Tool Park” is “Yes” then the application will follow the State Level Approval Flow
+RULE|Proceeding generated for individual CAF application will be used to generate the GO for the meeting
+RULE|If the land requirement in “State Level Approval” is more than 10 Acres or if the source of land is KIADB and the land requirement is more than 2 Acres the CAF Application must be placed in LAC Meeting
+RULE|If the total proposed investment is more than 15Cr and up to 500Cr the CAF Application will be placed in SLSWCC
+RULE|If the investment is more than 500Cr the CAF application will be placed in HLSWCC
+RULE|In case the “Query Notification” raised by the Nodal officer is approved by the MD the Query will land in the dashboard of the investor
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

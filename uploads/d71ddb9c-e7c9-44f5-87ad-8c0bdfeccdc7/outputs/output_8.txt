@@ -1,0 +1,93 @@
+PAGE|16|Common Application Form Submission
+
+SECTION|1|CAF Navigation and Submission
+
+FIELD|1
+NAME|company_details_tab
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|Yes
+SOURCE|STATIC
+
+FIELD|2
+NAME|save_and_next
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|3
+NAME|caf_submission_button
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|4
+NAME|caf_application_number
+TYPE|text
+MANDATORY|Auto Populated
+GRID|12
+MAX_LENGTH|20
+PATTERN|^[A-Z]{5}[0-9]{4}[0-9]{2}[A-Z]{1}$
+VALIDATION|PAN No + 4 Digit Sub District LGD code + 2 Digit Sequence No + 1 Alpha value for Activity
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: CAF_DB|application_number
+
+FIELD|5
+NAME|caf_edit_request
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|500
+PATTERN|NA
+VALIDATION|Must not be processed by MD; Requires justification
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|6
+NAME|caf_withdrawal_request
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|500
+PATTERN|NA
+VALIDATION|Requires valid justification
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+SECTION RULES
+RULE|Before filling out the CAF, the system must verify if the investor's DSC is registered; if not, redirect to DSC registration page.
+RULE|Any industrial unit seeking secondary clearances must first obtain CAF approval.
+RULE|Existing offline industrial units applying for expansion, diversification, or modernization must obtain CAF approval.
+RULE|All clearances post-go-live must be linked to the unique CAF ID.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+- CAF ID format: PAN + LGD Code + Sequence + Activity Code (M/S)
+
+APPENDIX|B|APPLICATION STATUS FLOW
+- Form sequence: Company Details -> Authorized Signatory -> Proposed Project -> Project Finance -> Project Requirement -> Assistance -> Supporting Documents -> Payment -> Application Signing -> Summary -> Submit
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+- Not specified in source
+
+APPENDIX|D|SRS AUTHORING GUIDE
+- N/A

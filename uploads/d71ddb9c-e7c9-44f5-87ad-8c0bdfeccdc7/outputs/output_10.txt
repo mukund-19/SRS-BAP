@@ -1,0 +1,154 @@
+PAGE|18|CAF Approval
+SECTION|1|Company Details
+
+FIELD|1
+NAME|New / Existing
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|new
+READONLY|No
+SOURCE|STATIC
+OPTIONS|New|new
+OPTIONS|Existing Offline|existing_offline
+HELP_TEXT|Existing Offline – Industrial unit already in operation but not registered on Single Window Portal
+
+FIELD|2
+NAME|Type of Proposal
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: Proposal_Type|Type
+OPTIONS|New Project|new_project
+OPTIONS|Expansion|expansion
+OPTIONS|Diversification|diversification
+OPTIONS|Modernization|modernization
+OPTIONS|Closure|closure
+CONDITION|On selection of Expansion, Diversification and Modernization system will prompt with message “For an application to be eligible for expansion, diversification or modernization the investment in VFA should be at least 25% more than the previous investment in VFA, Alternatively, you may apply for an amendment”
+
+FIELD|3
+NAME|CAF Id
+TYPE|select
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: Approved_CAF|CAF_ID
+CONDITION|This field will be displayed if the “Type of Proposal” is Expansion, Diversification and Modernization. Lists all approved CAF IDs against the registered PA. When selected, data automatically populates the new CAF form.
+
+FIELD|4
+NAME|Name of the Company/Unit/Trust
+TYPE|text
+MANDATORY|Auto Populated
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: Investor_Registration|Company_Name
+HELP_TEXT|Auto populated from investor registration details. Store as plain text with encryption at rest.
+
+FIELD|5
+NAME|Primary Activity of Project
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: Project_Activity|Activity
+OPTIONS|Manufacturing|manufacturing
+OPTIONS|Service|service
+
+FIELD|6
+NAME|Constitution of the Establishment
+TYPE|text
+MANDATORY|Auto Populated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: Investor_Registration|Constitution
+HELP_TEXT|Auto populated from investor registration details and shall be non-editable.
+
+FIELD|7
+NAME|PAN / Company PAN No
+TYPE|text
+MANDATORY|Auto Populated
+GRID|6
+MAX_LENGTH|10
+PATTERN|^[A-Z]{5}[0-9]{4}[A-Z]{1}$
+VALIDATION|Mask during display (last 4 characters visible)
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: Investor_Registration|PAN
+HELP_TEXT|Store as encrypted at rest and in transit.
+
+FIELD|8
+NAME|Corporate Identification Number (CIN)
+TYPE|text
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|21
+PATTERN|^[A-Z]{1}[0-9]{5}[A-Z]{2}[0-9]{4}[A-Z]{3}[0-9]{6}$
+VALIDATION|Authenticated from CIN API
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+CONDITION|Available for entry if Constitution is Public Limited Company, Private Limited Company, One person Company, Section 8 Company, or LLP.
+
+FIELD|9
+NAME|Limited Liability Partnership Identification Number (LLPIN)
+TYPE|text
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|8
+PATTERN|^[A-Z]{3}-[0-9]{4}$
+VALIDATION|Authenticated from CIN API
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+CONDITION|Available for entry if Constitution is LLP.
+
+FIELD|10
+NAME|Do you have GST Number
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Yes|yes
+OPTIONS|No|no
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|Store all sensitive identifiers (PAN, CIN, LLPIN) with encryption at rest and in transit.
+RULE|Mask sensitive identifiers during display as per IT Act 2000 and DPIIT Guidelines.
+
+APPENDIX|B|APPLICATION STATUS FLOW
+NA
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+NA
+
+APPENDIX|D|SRS AUTHORING GUIDE
+NA

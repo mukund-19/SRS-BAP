@@ -1,0 +1,159 @@
+PAGE|22|CAF Approval
+SECTION|1|Establishment Details
+NOTE|Not specified in source
+
+FIELD|19
+NAME|Constitution of the Establishment
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Auto fetch from CIN API if applicable; else select from dropdown
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: ESTABLISHMENT_MASTER|constitution_type
+
+OPTIONS|Public Limited Company|public_limited_company
+OPTIONS|Private Limited Company|private_limited_company
+OPTIONS|One person Company|one_person_company
+OPTIONS|Section 8 Company|section_8_company
+OPTIONS|LLP|llp
+
+CONDITION|If Constitution is Public/Private/One person/Section 8/LLP, auto fetch from CIN; else manual selection.
+HELP_TEXT|Select the legal constitution of the establishment.
+
+FIELD|19a
+NAME|District
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Cascading field; list of states/districts mapped with India via LGD
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: LGD_MASTER|district_list
+
+CONDITION|Cascading: Based on Country selection (India only).
+HELP_TEXT|Select the district from the Local Government Directory.
+
+FIELD|20
+NAME|Taluk
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Cascading field; list of Taluk mapped with districts via LGD
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: LGD_MASTER|taluk_list
+
+CONDITION|Cascading: Based on District selection.
+HELP_TEXT|Select the taluk from the Local Government Directory.
+
+FIELD|21
+NAME|City
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|50
+PATTERN|^[a-zA-Z0-9 ]+$
+VALIDATION|No special characters
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|22
+NAME|Pin / Zip Code
+TYPE|number
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|10
+PATTERN|^\d{1,10}$
+VALIDATION|No special characters
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|23
+NAME|Std Code
+TYPE|number
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|^\d+$
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|24
+NAME|Phone Number
+TYPE|tel
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|^\d+$
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|25
+NAME|Country Code
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ISO ALPHA-2, ISO ALPHA-3 and Numerical Country Codes
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: COUNTRY_MASTER|country_code
+
+HELP_TEXT|On selection of Country code system will show Country Name also.
+
+FIELD|26
+NAME|Mobile
+TYPE|tel
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|15
+PATTERN|^\d{1,15}$
+VALIDATION|Store encrypted and ensure 2FA; IT Act 2000 compliant
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|27
+NAME|Email
+TYPE|email
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$
+VALIDATION|Must contain one @, valid domain; Store as encrypted
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|28
+NAME|Correspondence Address and Corporate Office Address is Same
+TYPE|checkbox
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|If checked, copy corporate address to correspondence
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|All sensitive fields (Mobile, Email) must be stored encrypted as per IT Act 2000.
+RULE|LGD fields are cascading and restricted to India context where applicable.
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

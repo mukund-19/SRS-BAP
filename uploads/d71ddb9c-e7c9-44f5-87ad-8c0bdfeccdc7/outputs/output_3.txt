@@ -1,0 +1,17 @@
+APPENDIX|A|GLOBAL BUSINESS RULES
+- Acronyms defined in pages 7-8 apply to all fields and labels within the CAF system.
+- All industrial documentation referencing the Govt. of Karnataka must use standardized acronyms (e.g., KUM, KIADB, KSPCB).
+- Standardized measurement units (sq mts, KLPD, KVA) must be enforced for project technical data.
+
+APPENDIX|B|APPLICATION STATUS FLOW
+- Not specified in source.
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+- Not specified in source.
+
+APPENDIX|D|SRS AUTHORING GUIDE
+- All fields derived from the FRS must adhere to the CAF red template structure.
+- Field types must strictly follow: text, select, radio, checkbox, date, tel, email, textarea, file, number, multiselect, hidden.
+- Conditional logic must be explicitly stated in the CONDITION field.
+
+NOTE|The provided source text contains acronym definitions for the Karnataka Udyog Mitra (KUM) Single Window System. These definitions serve as the master glossary for field naming conventions throughout the SRS.

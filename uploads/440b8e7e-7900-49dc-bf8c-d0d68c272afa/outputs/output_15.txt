@@ -1,0 +1,61 @@
+PAGE|27|MD Dashboard Actions
+SECTION|1|CAF Application Management Actions
+
+FIELD|1
+NAME|MD_Action_Selection
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+OPTIONS|View CAF Application|view_caf_application
+OPTIONS|Cancel Application|cancel_application
+OPTIONS|Pull to login|pull_to_login
+OPTIONS|Process Offline|process_offline
+OPTIONS|Approve for Meeting|approve_for_meeting
+OPTIONS|Download PDF|download_pdf
+OPTIONS|Add to Meeting|add_to_meeting
+OPTIONS|Allocated to Nodal Officer|allocated_to_nodal_officer
+OPTIONS|Approve Edit Request|approve_edit_request
+OPTIONS|Approve Onboarding|approve_onboarding
+OPTIONS|Approve Edit|approve_edit
+
+CONDITION|IF STATUS='Allocated' THEN ACTIONS IN (view_caf_application, cancel_application, pull_to_login, process_offline)
+CONDITION|IF STATUS='Approved' THEN ACTIONS IN (view_caf_application, cancel_application)
+CONDITION|IF STATUS='Pending with Me' THEN ACTIONS IN (view_caf_application, pull_to_login, process_offline, cancel_application)
+CONDITION|IF FORWARDED_BY='JD' THEN ACTIONS IN (view_caf_application, process_offline, pull_to_login, approve_for_meeting)
+CONDITION|IF STATUS IN ('Pending with JD', 'Pending with DD') THEN ACTIONS IN (view_caf_application, pull_to_login, process_offline)
+CONDITION|IF STATUS='Processing Offline' THEN ACTIONS IN (download_pdf, view_application, add_to_meeting)
+CONDITION|IF STATUS='Edit Requested' THEN ACTIONS IN (view_application, allocated_to_nodal_officer, approve_edit_request, pull_to_login)
+CONDITION|IF STATUS='Withdrawal Requested' THEN ACTIONS IN (view_application, allocated_to_nodal_officer, approve_edit_request, pull_to_login)
+CONDITION|IF TYPE='Application Onboarding' THEN ACTIONS IN (view_application, approve_onboarding, approve_edit)
+
+HELP_TEXT|Select available action based on current application status.
+
+FIELD|2
+NAME|Nodal_Officer_Assignment
+TYPE|select
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: USER_MANAGEMENT|NODAL_OFFICERS
+
+CONDITION|IF ACTION_SELECTED='allocated_to_nodal_officer' THEN SHOW FIELD
+HELP_TEXT|Select the Nodal Officer to whom the application is to be assigned.
+
+RULE|MD can view application timeline upon selecting view icon.
+RULE|MD must specify Nodal Officer name when performing Allocate to Nodal Officer action.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

@@ -1,0 +1,105 @@
+PAGE|6|CAF Application Processing
+SECTION|8.29|Create Meeting Agenda
+NOTE|Not specified in source
+
+FIELD|8.29.1
+NAME|Meeting Date
+TYPE|date
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Date must be future
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|8.29.2
+NAME|Agenda Items
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+SECTION|8.30|Upload GO and Approve the Application
+NOTE|Upload Government Order (GO) document and process application approval
+
+FIELD|8.30.1
+NAME|Upload Government Order
+TYPE|file
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Accept .pdf only
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|8.30.2
+NAME|Approval Status
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: caf_status|status_code
+
+OPTIONS|Approved|approved
+OPTIONS|Rejected|rejected
+
+SECTION|8.35|Forward to JD / Query Notification
+NOTE|Forwarding workflow for Joint Director (JD) review
+
+FIELD|8.35.1
+NAME|Action Selection
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|forward_to_jd
+READONLY|No
+SOURCE|STATIC
+
+OPTIONS|Forward to JD|forward_to_jd
+OPTIONS|Raise Query|raise_query
+
+CONDITION|FIELD|8.35.1|EQUALS|raise_query|SHOW|8.36
+
+SECTION|8.36|Requesting Approval to Raise Query
+NOTE|Internal approval process for generating queries to the investor
+
+FIELD|8.36.1
+NAME|Query Reason
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|1000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|All file uploads must not exceed 5MB.
+RULE|Application status changes require system audit log entries.
+
+APPENDIX|B|APPLICATION STATUS FLOW
+RULE|Draft -> Submitted -> Under Processing -> Query Raised -> Resubmitted -> Approved/Rejected.
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+RULE|Only PDF, JPEG, and PNG formats are permitted for official attachments.
+
+APPENDIX|D|SRS AUTHORING GUIDE
+RULE|All fields must be mapped to the database schema defined in the KUM master tables.

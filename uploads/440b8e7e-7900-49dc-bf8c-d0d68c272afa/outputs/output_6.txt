@@ -1,0 +1,176 @@
+PAGE|14|Application Management and Workflow
+SECTION|4.2|Application Processing Features
+NOTE|Features extracted from functional requirements regarding withdrawal, edits, amendments, and escalations.
+
+FIELD|12
+NAME|withdraw_application
+TYPE|text
+MANDATORY|No
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|13
+NAME|md_approve_withdrawal
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: MD_APPROVAL|status
+OPTIONS|Approve|approve
+OPTIONS|Reject|reject
+
+FIELD|14
+NAME|request_application_edit
+TYPE|text
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|If application_status == 'submitted'
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|15
+NAME|md_approve_edit
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: MD_APPROVAL|edit_status
+OPTIONS|Approve|approve
+OPTIONS|Reject|reject
+
+FIELD|16
+NAME|apply_amendment
+TYPE|text
+MANDATORY|No
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Only for approved_applications
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|17
+NAME|expansion_modernization_diversification
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Modernization|modernization
+OPTIONS|Expansion|expansion
+OPTIONS|Diversification|diversification
+
+FIELD|18
+NAME|district_level_clearance
+TYPE|text
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|If investment < 15Cr
+DEFAULT|NA
+READONLY|Yes
+SOURCE|STATIC
+
+FIELD|19
+NAME|offline_application_processing
+TYPE|file
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|20
+NAME|ratification_status
+TYPE|text
+MANDATORY|Auto Populated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|pending_ratification
+READONLY|Yes
+SOURCE|MASTER: COMMITTEE|ratification
+
+FIELD|21
+NAME|onboarding_legacy_application
+TYPE|text
+MANDATORY|No
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Applications submitted prior to 2013
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|22
+NAME|appeal_request
+TYPE|textarea
+MANDATORY|No
+GRID|12
+MAX_LENGTH|500
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|23
+NAME|respond_to_query
+TYPE|text
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Triggered by Nodal Officer notification
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|24
+NAME|application_cancellation_md
+TYPE|text
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|If unit performance is unsatisfactory
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+SECTION|4.3|Use Cases and Scenarios
+RULE|RULE_01: Combined Application Form (CAF) supports new units and modification (expansion/diversification/modernization) of existing units.
+RULE|RULE_02: CAF workflow involves MD, Deputy Director, and Joint Director.
+RULE|RULE_03: District level workflow involves JD-DIC, AD-DIC, and DD-DIC.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

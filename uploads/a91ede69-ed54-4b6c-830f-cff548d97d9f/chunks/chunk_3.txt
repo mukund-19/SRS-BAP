@@ -1,0 +1,76 @@
+List of Acronyms
+The following table lists some common acronyms, and their definition as used in the context of this
+document
+Acronym Abbreviation Meaning
+AD DIC Assistant Director District Assistant Director District Industries Centre
+Industries Centre
+API Application Programming Technical term
+Interface
+CAF Combined Application Form Combined Application Form
+CIN Corporate Identification Number Identification Number
+CPCB Central Pollution Control Board Pollution Control Board
+DD Deputy Director Deputy Director
+DD DIC Deputy Director District Industries Deputy Director District Industries Centre
+Centre
+DLSWCC District Level Single Window District Level Single Window Clearance
+Clearance Committee Committee
+DPR Detailed Project Report Document type
+DSC Digital Signature Electronic, encrypted stamp of authentication
+on digital information
+ECB External Commercial Borrowing Commercial loan in foreign currency
+FDI Foreign Direct Investment Investment from outside a country
+GOK Government of Karnataka Government of Karnataka
+GSTIN Goods and Services Tax Goods & Services Tax Identification Number
+Identification Number
+HLSWCC High Level Single Window High Level Single Window Clearance
+Clearance Committee Committee
+IEM Industrial Entrepreneur A document that records information about the
+Memorandum establishment of an industrial unit in India
+IL Industrial Licence An industrial license is a written permission
+from the government to an industrial unit to
+manufacture specific products
+IT Income Tax Income Tax
+JD Joint Director Joint Director
+JD DIC Joint Director District Industries Joint Director District Industries Centre
+Centre
+KIADB Karnataka Industrial Areas Department Name
+Development
+KLPD Kilo liter per day Unit to measure liquid consumption per day
+KSPCB Karnataka State Pollution Control Pollution control board
+Board
+KSSIDC Karnataka State Small Industries Government agency that promotes and
+Development Corporation develops small-scale industries in Karnataka
+Page 7
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Acronym Abbreviation Meaning
+KUM Karnataka Udyog Mitra Department Name
+KVA Kilo Volt Ampere Unit of Power
+LAC Land Audit Committee Land Audit Committee
+LLPIN Limited Liability Partnership A unique 7-digit number that identifies a Limited
+Identification Number Liability Partnership (LLP) in India
+MD Managing Director Managing Director
+NSWS National Single Window System Technical term
+PAN Permanent Account Number Permanent Account Number
+PIN Postal Index Number Postal Index Number
+SC Scheduled Caste Scheduled Caste
+SI Standard International Standard International Unit
+SLSWCC State Level Single Window State Level Single Window Clearance
+Clearance Committee Committee
+sq mts Square Meters Unit to measure area
+SSO Single Sign On Technical term
+ST Scheduled Tribe Scheduled Tribe
+STD Subscriber Trunk Dialing Subscriber Trunk Dialing
+SWS Single Window System Technical term
+TMTP Tumakuru Machine Tool Par A joint project between the Government of India
+and the Government of Karnataka to establish
+a machine tool manufacturing hub in
+Tumakuru, Karnataka
+VFA Value of Fixed Asset Value of Fixed Asset
+Page 8
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+2. List of Features and User Stories in Scope
+The below list of user stories is mapped to feature.

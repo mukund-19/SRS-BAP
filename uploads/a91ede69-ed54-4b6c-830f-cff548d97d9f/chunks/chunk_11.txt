@@ -1,0 +1,89 @@
+T Number Textbox Varchar Conditionally ► This field will be displayed if the value
+of "Do you have a GST Number?" is
+set to Yes.
+► The field will be validated through the
+GST API.
+► If the GST API is unavailable,
+validation will be performed using
+structural validation i.e. 15-character
+alphanumeric code structured as
+follows:
+► First 2 Characters: The state code
+as per the Indian Census (e.g., 29 for
+Karnataka).
+► Next 10 Characters: The PAN
+(Permanent Account Number) of the
+taxpayer or entity.
+► 13th Character: Entity code to
+distinguish between multiple
+Page 20
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Sl. Data field Type Data Mandatory Description
+No. Type
+registrations under the same PAN in a
+state (e.g., 1, 2, etc.).
+► 14th Character: Reserved for future
+use (currently "Z" by default).
+► 15th Character: A checksum digit,
+which may be a number or an
+alphabet.
+► Example: 29ABCDE1234F1Z5
+► Store as plain text, with encryption for
+sensitive data related to taxes as per
+GST Act, DPIIT Guidelines
+1D2a.t e of Date Date Yes ► Date of Incorporation will get auto
+Incorporation populated from investor registration
+details and shall be non-editable
+except in case the “Constitution of
+Establishment ” has been selected as
+Sole Proprietorship
+► In case of sole proprietorship, the field
+will be editable
+1D3a.t e of Date Date Conditionally ► This field will be displayed if the “Type
+Business of Proposal” is Expansion,
+Commenceme Diversification and Modernization.
+nt ► The selected date should not be a
+future date and date prior to “Date of
+Incorporation.”
+1Is4 a. Startup Radio Yes/No
+Company
+Corporate Address
+1A5d.d ress Line Textbox Varchar Yes Will auto fetch from CIN API if the
+1 “Constitution of the Establishment” Is
+► Public Limited Company
+► Private Limited Company
+► One person Company
+► Section 8 Company
+► LLP
+For remaining user will manually enter
+the address
+1A6d.d ress Line Textbox Varchar Optional Will auto fetch from CIN API if the
+2 “Constitution of the Establishment” Is
+► Public Limited Company
+► Private Limited Company
+► One person Company
+► Section 8 Company
+► LLP
+Page 21
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Sl. Data field Type Data Mandatory Description
+No. Type
+For remaining user will manually enter
+the address
+1C7o.u ntry Dropdown Master Yes Will auto fetch from CIN API if the
+“Constitution of the Establishment” Is
+► Public Limited Company
+► Private Limited Company
+► One person Company
+► Section 8 Company
+► LLP
+For remaining user will select from drop
+down list
+Country Codes List - ISO ALPHA-2, ISO
+ALPHA-3 and Numerical Country Codes -
+Nations Online Project
+1S8ta.

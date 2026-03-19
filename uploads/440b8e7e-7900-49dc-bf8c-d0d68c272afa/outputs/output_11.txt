@@ -1,0 +1,97 @@
+PAGE|20|CAF Approval
+SECTION|1|GST and Incorporation Details
+
+FIELD|1
+NAME|GST Number
+TYPE|text
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|15
+PATTERN|^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$
+VALIDATION|GST API validation; structural validation if API unavailable
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+CONDITION|Display if "Do you have a GST Number?" is Yes
+
+FIELD|2
+NAME|Date of Incorporation
+TYPE|date
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Auto populated from investor registration
+DEFAULT|NA
+READONLY|Conditional (Readonly unless Constitution of Establishment is Sole Proprietorship)
+SOURCE|NA
+
+FIELD|3
+NAME|Date of Business Commencement
+TYPE|date
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Selected date <= Current date; Date >= Date of Incorporation
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+CONDITION|Display if "Type of Proposal" is Expansion, Diversification or Modernization
+
+FIELD|4
+NAME|Startup Company
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+OPTIONS|Yes|yes
+OPTIONS|No|no
+
+SECTION|2|Corporate Address
+
+FIELD|5
+NAME|Address Line 1
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Auto fetch from CIN API if Constitution of Establishment is Public Limited, Private Limited, One Person, Section 8 or LLP; else manual entry
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: CIN_API|address_line_1
+
+FIELD|6
+NAME|Address Line 2
+TYPE|text
+MANDATORY|No
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Auto fetch from CIN API if Constitution of Establishment is Public Limited, Private Limited, One Person, Section 8 or LLP; else manual entry
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: CIN_API|address_line_2
+
+FIELD|7
+NAME|Country
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Auto fetch from CIN API if Constitution of Establishment is Public Limited, Private Limited, One Person, Section 8 or LLP; else select from list
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: Country_Master|country_code
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|GST Number requires 15-character alphanumeric format (2 state, 10 PAN, 1 entity, 1 future, 1 checksum).
+RULE|Sensitive tax data must be encrypted per GST Act and DPIIT Guidelines.
+RULE|CIN API auto-population triggers for specific corporate entity types.

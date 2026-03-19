@@ -1,0 +1,178 @@
+PAGE|11|Master Data
+SECTION|1|Project Basic Information
+
+FIELD|1
+NAME|Type of Proposal
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: proposal_master|type_of_proposal
+
+FIELD|2
+NAME|Primary Activity of Project
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: activity_master|primary_activity
+
+FIELD|3
+NAME|Constitution of the Establishment
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: establishment_master|constitution_type
+
+FIELD|4
+NAME|Location Hierarchy
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: location_master|country_state_district_taluk_hobli_village
+
+FIELD|5
+NAME|Gender
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Male|male
+OPTIONS|Female|female
+OPTIONS|Transgender|transgender
+
+FIELD|6
+NAME|Category
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: category_master|category_name
+
+FIELD|7
+NAME|Industrial Activity Details
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: industrial_data|activity_sector_unit
+
+FIELD|8
+NAME|Source of Land
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: land_master|source_of_land
+
+FIELD|9
+NAME|Type of generation
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: generation_master|type_of_generation
+
+PAGE|12|Reference Data
+SECTION|2|Industry and Regulatory Parameters
+
+FIELD|10
+NAME|Type of Activity for Proposed Industry
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|As per KSPCB Guidelines
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: kspcb_master|activity_type
+
+FIELD|11
+NAME|Environment Clearance
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Yes|yes
+OPTIONS|No|no
+
+FIELD|12
+NAME|Policy Name
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: policy_master|policy_name
+
+FIELD|13
+NAME|Sectors/activities for Industrial License
+TYPE|multiselect
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: license_master|sectors_activities
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|Investor must complete CAF as prerequisite for all approvals.
+
+APPENDIX|B|APPLICATION STATUS FLOW
+RULE|Submission -> MD Allocation -> Nodal Officer Processing -> JD Processing -> Committee Meeting -> GO Generation.
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+RULE|Not specified in source.
+
+APPENDIX|D|SRS AUTHORING GUIDE
+RULE|System must support multi-role workflow (Investor, MD, Nodal Officer, JD).

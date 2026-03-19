@@ -1,0 +1,263 @@
+PAGE|11|Master Data
+SECTION|1|Project Basic Information
+
+FIELD|1
+NAME|Type of Proposal
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: master_data|type_of_proposal
+OPTIONS|New|new
+OPTIONS|Expansion|expansion
+OPTIONS|Diversification|diversification
+
+FIELD|2
+NAME|Primary Activity of Project
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|255
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: master_data|primary_activity
+
+FIELD|3
+NAME|Constitution of the Establishment
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: master_data|constitution_type
+
+FIELD|4
+NAME|Country
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|India
+READONLY|Yes
+SOURCE|MASTER: location_master|country
+
+FIELD|5
+NAME|State
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|Karnataka
+READONLY|Yes
+SOURCE|MASTER: location_master|state
+
+FIELD|6
+NAME|District
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: location_master|district
+
+FIELD|7
+NAME|Taluk
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: location_master|taluk
+
+FIELD|8
+NAME|Hobli
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: location_master|hobli
+
+FIELD|9
+NAME|Village
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: location_master|village
+
+FIELD|10
+NAME|Gender
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Male|male
+OPTIONS|Female|female
+OPTIONS|Other|other
+
+FIELD|11
+NAME|Category
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: master_data|category
+
+FIELD|12
+NAME|Activity
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|255
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: master_data|activity
+
+FIELD|13
+NAME|Sector
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|255
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: master_data|sector
+
+FIELD|14
+NAME|Unit (SI Units)
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|50
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|15
+NAME|Source of Land
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: master_data|source_of_land
+
+FIELD|16
+NAME|Type of Generation
+TYPE|text
+MANDATORY|No
+GRID|6
+MAX_LENGTH|100
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+PAGE|12|Application Configuration
+SECTION|2|Industry and Regulatory Master
+
+FIELD|17
+NAME|Type of Activity for Proposed Industry (As per KSPCB Guidelines)
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: kspcb_master|activity_type
+
+FIELD|18
+NAME|Environment Clearance Required
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|no
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Yes|yes
+OPTIONS|No|no
+
+FIELD|19
+NAME|Policy Name
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: policy_master|policy_name
+
+FIELD|20
+NAME|Sectors/activities for Industrial License
+TYPE|multiselect
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: industrial_license|sectors
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|Investor must complete all mandatory fields in CAF to proceed.
+RULE|Application routing follows MD -> Nodal Officer -> JD -> MD approval flow.
+APPENDIX|B|APPLICATION STATUS FLOW
+RULE|Draft -> Submitted -> Pending Nodal/MD -> Pending JD -> Under Committee Review -> Approved (GO Generated).
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+RULE|Only PDF, JPEG, PNG allowed. Max size 5MB.
+APPENDIX|D|SRS AUTHORING GUIDE
+RULE|All fields must map to a database table or be marked as STATIC/NA.

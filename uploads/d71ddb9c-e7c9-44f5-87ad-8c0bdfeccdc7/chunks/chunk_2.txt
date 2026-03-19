@@ -1,0 +1,44 @@
+Bookmark not defined.
+8.29. Create Meeting Agenda ......................................... Error! Bookmark not defined.
+8.30. Upload GO and Approve the Application ................ Error! Bookmark not defined.
+8.31. Update Application with updated allotment in meeting .......... Error! Bookmark not
+defined.
+8.32. DD Application Processing ..................................... Error! Bookmark not defined.
+8.33. File Noting ............................................................. Error! Bookmark not defined.
+iv
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0,
+
+8.34. Executive Summary ............................................... Error! Bookmark not defined.
+8.35. Forward to JD / Query Notification ......................... Error! Bookmark not defined.
+8.36. Requesting Approval to Raise Query ..................... Error! Bookmark not defined.
+8.37. JD Application Processing- Forward to MD / Send Back to Nodal Officer ...... Error!
+Bookmark not defined.
+8.38. Offline Application Processing ............................... Error! Bookmark not defined.
+8.39. Appeal ................................................................... Error! Bookmark not defined.
+9. Flow Diagrams ................................................... Error! Bookmark not defined.
+9.1. Flow Diagram- Process flow Diagram of In Principle Approval Application ............ Error!
+Bookmark not defined.
+9.2. Flow Diagram- Process flow Diagram of In Principle Approval Application –
+Amendments ........................................................................ Error! Bookmark not defined.
+9.3. Process flow Diagram Query to Investor / Forward to MD ............ Error! Bookmark not
+defined.
+9.4. Process flow Diagram Revert to Nodal / Forward to MD Error! Bookmark not defined.
+v
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0,
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Preface
+This document outlines the features and functionalities of the Combined Application Form (CAF),
+designed for establishing new industrial units across various districts and zones of Karnataka, as well
+as for the expansion, diversification, and modernization of existing industrial units in the state.
+It details the CAF application process, including submission and processing by KUM officials at both
+state and district offices and by KUM committees. Additionally, it covers key activities related to CAF
+approvals, such as amendments, recording government orders, scheduling meetings for approvals,
+ratifications, appeals, application withdrawals, and cancellations.
+Any existing offline industrial unit in Karnataka that wishes to obtain secondary clearances through
+the Single Window portal will also obtain approval
+Page 6
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+1.

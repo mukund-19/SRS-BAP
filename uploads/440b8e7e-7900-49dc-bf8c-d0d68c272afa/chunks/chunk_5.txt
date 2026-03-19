@@ -1,0 +1,67 @@
+Master Data
+► Type of Proposal
+Management
+► Primary Activity of Project
+► Constitution of the Establishment
+► Country State District, Taluk, Hobli, Village
+► Gender
+► Category
+► Activity, Sector, Unit(SI Units)PD
+► Source of Land
+► Type of generation
+Page 11
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Referenc Business Features
+e# Requirement
+► Type of Activity for Proposed Industry (As per KSPCB
+Guidelines)
+► Environment Clearance
+► Policy Name
+► Sectors/activities for Industrial License
+► Document Master
+► Application Status Master
+Page 12
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+4.2. User Requirements
+UR# Feature Description
+1. Investor to Fill CAF form The investor will be able to fill the CAF form which
+will be the basis of all the approvals
+2. The MD will be able to Once the application is submitted by the investor
+allocate the application to the application lands into the dashboard of the
+the nodal officer MD who allocates the application to the Nodal
+officer
+3. The MD will be able to pull The MD will be acle to pull the application in his
+the application in his login and process the application bypassing the
+account nodal officer and the JD
+4. The Nodal officer will be The nodal will be able to process and forward the
+able to process the application to JD that has been allocated to him
+application
+5. The JD will be able to The JD will be able to process the application that
+process the application has been forwarded to him by the nodal officer
+6. The MD will be able to Once the Managing Director confirms that the
+approve the application for application forwarded by the Joint Director is
+meeting accurate, he can schedule it for a committee
+meeting
+7. The MD will be able to The MD will be able to create meetings of type
+create meeting LAC,SLWCC,HLSWCC
+8. The MD will be able to add The MD will be able to add an application to the
+an application to meeting meeting, the system will be able to identify the
+qualifying application for a meeting type
+9. The MD will be able to The MD will be able to generate the agenda of the
+generate the meeting meeting, which will be a PDF document which will
+agenda be placed in the committee meeting
+10. The MD will be able to add The MD will be able to add proceedings of the
+proceedings meeting
+Page 13
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+UR# Feature Description
+11. The System will be able to The system will be able to generate a server-
+generate the GO signed Government Order (GO) for each
+application based on the meeting proceedings
+12.

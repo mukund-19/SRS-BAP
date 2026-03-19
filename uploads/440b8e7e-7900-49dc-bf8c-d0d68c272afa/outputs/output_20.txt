@@ -1,0 +1,46 @@
+PAGE|34|CAF Approval
+SECTION|1|Post-Submission Processing
+NOTE|Karnataka Udyog Mitra single window system - Phase 1
+
+FIELD|1
+NAME|caf_application_status
+TYPE|text
+MANDATORY|Auto Populated
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|Submitted
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status
+
+FIELD|2
+NAME|md_query_notification
+TYPE|text
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|If MD approves, investor dashboard must update to allow field modification
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: caf_approvals|query_status
+
+SECTION|2|CAF Application Rules
+RULE|If the CAF application is rejected no further action against the CAF application is allowed
+RULE|If the CAF application is differed, then the CAF application will be available to be placed in a different committee meetings of the same type
+RULE|If the CAF application is approved the investor will be able to apply for the second level clearances or ABC
+RULE|The CAF application status can be tracked from public page
+RULE|If the MD approves the Query Notification the CAF application will land on the investor dashboard and the investor will be able to modify the section of the CAF form against which the DD has raised the query
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+Not specified in source
+
+APPENDIX|B|APPLICATION STATUS FLOW
+Rejected: No further action allowed; Differed: Re-assign to committee meeting; Approved: Proceed to second level clearances/ABC
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+Not specified in source
+
+APPENDIX|D|SRS AUTHORING GUIDE
+Standard CAF Approval process mapping for KUM single window system phase 1

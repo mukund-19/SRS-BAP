@@ -1,0 +1,65 @@
+PAGE|16|Common Application Form Submission
+
+SECTION|1|CAF Submission Process
+
+FIELD|1
+NAME|caf_application_number
+TYPE|text
+MANDATORY|Auto Generated
+GRID|12
+MAX_LENGTH|20
+PATTERN|^[A-Z0-9]{10}\d{4}\d{2}[MS]$
+VALIDATION|Unique ID generation based on PAN, LGD code, Sequence and Activity type
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: CAF_APPLICATION|APPLICATION_ID
+
+FIELD|2
+NAME|submit_caf
+TYPE|hidden
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|3
+NAME|caf_edit_request
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|500
+PATTERN|NA
+VALIDATION|Only if status is not processed by MD
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|4
+NAME|caf_withdrawal_justification
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|500
+PATTERN|NA
+VALIDATION|Required for withdrawal of approved CAF
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+CONDITION|If DSC_Registered == False, redirect to DSC_Registration_Page
+CONDITION|If Application_Status == Submitted && MD_Processed == False, enable Edit_Request
+CONDITION|If Application_Status == Approved, enable Withdrawal_Request
+
+RULE|Any industrial unit seeking secondary clearances through the Single Window portal must first obtain CAF approval.
+RULE|Existing offline industrial units in Karnataka applying for expansion, diversification, or modernization through the Single Window portal must obtain CAF approval.
+RULE|All clearances obtained after the CAF module goes live will be linked to the unique CAF ID.
+RULE|System must verify DSC registration before allowing CAF form access.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

@@ -1,0 +1,57 @@
+► No payment will be required from investors when transitioning an offline
+application to an online format.
+► For cases involving Expansion, Diversification, and Modernization, the
+application ID will be generated in the format: [CAFID]-[3-digit running
+number].
+► For an application to be classified as a Social Category Type (which
+includes SC, ST, Women, Minorities, Backward Classes, Physically
+Handicapped, and Ex-servicemen), all promoters must belong to the
+same social category or gender. If this condition is not met, the unit will
+be classified as a General Unit and the application fees is calculated
+accordingly
+► Only the authorized signatory will be able to sign the CAF application
+Exceptions / Alerts ► The system will display specific error or confirmation messages in the
+following situations:
+► Blank Mandatory Fields: If any required fields are left blank at
+submission, an error message will appear: "Please fill in all
+mandatory fields before proceeding."
+► Successful Save Transactions: Upon successfully saving a
+section, a confirmation message will display: "[Section Name] has
+been saved successfully. Please click on [Section Name] to
+complete it."
+► Successful Submit Transactions: When the form is successfully
+submitted, a confirmation message will appear: "Your form has
+Page 17
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+been submitted successfully! Your application number is
+[Application Number]. Please save this for future reference."
+► Failed Transactions: For errors such as incorrect mapping or
+validation failures, an error message will appear: "Something went
+wrong. Please try again later or contact support if the issue
+persists."
+►
+Post Conditions ► In case the total proposed investment is more than 15Cr or it is a
+“Tumakuru Machine Tool Park” based project it will follow the State Level
+Approval Process in other case it will follow the District Level Approval
+Process
+► The completed State Level CAF form should be visible in the dashboard
+and “Application list” of Managing Director, KUM post login
+► The MD will be able to allocate applications to a Nodal Officer for
+processing.
+► The MD will have the option to directly access and process applications,
+bypassing the Nodal Officer and Joint Director.
+► The MD will be able to approve CAF edits request of the investor if the
+provided justification is deemed valid.
+► The MD will be able to approve CAF withdrawals request of the investor if
+the justification is satisfactory.
+For District Level CAF ( Total project cost should be more than 15
+crore)
+► Completed District-Level CAF forms will be visible on the dashboard and
+in the "Application List" of the Joint Director or the respective district after
+login.
+► The Joint Director (JD) will be able to allocate CAFs to a Nodal Officer for
+processing.
+► The JD will be able to approve application edits request of the investor if
+the justification provided is valid.

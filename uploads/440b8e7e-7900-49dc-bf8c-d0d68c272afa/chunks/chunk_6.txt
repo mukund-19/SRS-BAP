@@ -1,0 +1,57 @@
+Withdraw Application The investor will have the ability to request the
+withdrawal of an application at any time
+13. MD approves Withdrawal The MD will be able to approve the withdrawal
+requested by the investor
+14. Application Edit The investor will be able to request edits to the
+application if it is in the submitted stage
+15. MD approves Edit The MD will be able to approve or reject edits
+requested by the investor
+16. Amendments The Investor will be able to apply for amendments
+for an approved application
+17. The investor will be able to The Investor will be able to apply for expansion
+apply for expansion modernization, expansion or diversification
+modernization, expansion or against an already approved application
+diversification
+18. The investor will be able to In case the investment is less than 15Cr the
+apply for district level single application will be processed by the district level
+window clearance officials
+19. Offline application The Managing Director may designate an
+processing application for offline processing, allowing them to
+download the PDF of the application for offline
+review
+20. Ratification Applications processed offline will be ratified
+online by the Managing Director during committee
+meetings
+21. Onboarding The offline applications summitted prior to 2013
+will be brought online
+22. Appeal The investor dissatisfied by the decision of the
+committee may appeal to a higher authority
+Page 14
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+UR# Feature Description
+23. Responding to The investor will be able respond to the
+Query/Notification Query/Notification raised by the Nodal Officer
+24. Application cancel The MD may cancel an already approved
+application if he finds that the performance of the
+unit is unsatisfactory
+4.3. Use cases and Usage Scenarios
+It will allow investor to submit online Combined Application Form (CAF), designed for establishing
+new industrial units across various districts and zones of Karnataka, as well as for the expansion,
+diversification, and modernization of existing industrial units in the state.
+Use Case Conventions
+1. Filling and Submitting CAF Form: Investors fill out and submit the CAF form for setting up
+new or modifying existing industrial units.
+2. CAF Workflow: The approval process of the CAF application involving the processing done
+by the Managing Director, Deputy Director and the Joint Director
+3. Amendments: The investor may apply of the changes in the application related to correction
+in the original decision of the committee or additional land or water or power requirement
+4. Amendments Workflow: The approval process of the amendments involving the processing
+done by the Managing Director, Deputy Director and the Joint Director
+5. District Level Workflow: The approval process of the CAF application involving the
+processing done by the Joint Director District Industries Centre, Additional Director District
+Industries Centre and the Deputy Director District Industries Centre
+6. Appeals: The process of investor challenging the decision of Single Window Clearance
+Committee
+7. Appeals Workflow: Processing appeals against decisions made on applications.

@@ -1,0 +1,121 @@
+PAGE|31|CAF Processing - Nodal Officer
+SECTION|1|Processing Form
+FIELD|1
+NAME|File Noting
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|2
+NAME|Executive Summary
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|5000
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|3
+NAME|Action
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Forward to JD|forward_to_jd
+OPTIONS|Query Notification|query_notification
+
+FIELD|4
+NAME|Query Remarks
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+CONDITION|Required if Action is Query Notification
+
+FIELD|5
+NAME|Signature
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+PAGE|32|CAF Processing - Joint Director
+SECTION|1|Processing Form
+FIELD|6
+NAME|File Noting
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|7
+NAME|Verify Executive Summary
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|5000
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|Yes
+SOURCE|STATIC
+
+FIELD|8
+NAME|Action
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Forward to MD|forward_to_md
+
+FIELD|9
+NAME|Signature
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Not specified in source
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|Nodal Officer must select either Forward to JD or Query Notification.
+RULE|Query Notification requires remarks against specific sections: Company Details, Authorized And Promoter Details, Proposed Project, Project Finance, Project Requirements, Assistance Details, Supporting Documents, Payment, Application Signing.
+RULE|Joint Director must verify the executive summary content including Proposed Activity, Investment, Employment, Location, Land Extent, Zoning, FAR, Justification, Category, Net Worth, and Background details.
+RULE|Digital signature required for final submission for both Nodal Officer and Joint Director.

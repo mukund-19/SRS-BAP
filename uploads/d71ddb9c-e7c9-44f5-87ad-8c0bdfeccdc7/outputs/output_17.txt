@@ -1,0 +1,159 @@
+PAGE|30|CAF Approval and Processing
+SECTION|1|Create Meeting
+FIELD|1
+NAME|meeting_type
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: MEETING_CONFIG|TYPE
+OPTIONS|LAC|lac
+OPTIONS|SLSWCC|slswcc
+OPTIONS|HSSWCC|hsswcc
+
+FIELD|2
+NAME|eligible_applications
+TYPE|checkbox
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: CAF_APPLICATION|APPLICATION_ID
+HELP_TEXT|Filtered list of applications eligible for selected meeting type
+
+SECTION|2|Upload Proceeding
+FIELD|3
+NAME|proceeding_file
+TYPE|file
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|pdf
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|4
+NAME|action_taken
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Approve|approve
+OPTIONS|Reject|reject
+OPTIONS|Defer|defer
+
+FIELD|5
+NAME|proceeding_details
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+SECTION|3|GO Upload
+FIELD|6
+NAME|go_document
+TYPE|file
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|pdf
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+RULE|If land_type == 'KIADB', system automatically generates 30% demand notice based on tentative land value and social category.
+
+SECTION|4|Approval of Query Raised by DD
+FIELD|7
+NAME|query_action
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Approve|approve
+OPTIONS|Reject|reject
+CONDITION|If approve, send query to investor; If reject, return application to Nodal Officer.
+
+SECTION|5|Cancel Application
+FIELD|8
+NAME|cancel_order_copy
+TYPE|file
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|pdf
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+SECTION|6|Nodal Officer Processing
+FIELD|9
+NAME|file_noting
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|5000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|10
+NAME|executive_summary_activity
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+FIELD|11
+NAME|executive_summary_investment
+TYPE|number
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|15
+PATTERN|^\d+(\.\d{1,2})?$
+VALIDATION|min=0
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|All file uploads must be restricted to PDF format under 5MB.
+APPENDIX|B|APPLICATION STATUS FLOW
+RULE|Applications move through Meeting, Proceeding, GO generation, and Final Approval stages.
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+RULE|Only .pdf files are permitted for proceeding and order copy uploads.
+APPENDIX|D|SRS AUTHORING GUIDE
+RULE|All fields map to the KUM Single Window System database schema.

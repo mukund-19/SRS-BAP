@@ -1,0 +1,93 @@
+Crore)
+o Employment
+o Proposed Location
+o Extent of Land (In Acres)
+o Land use as per zoning regulation.
+o FAR and plot coverage as per LPA Regulations
+o Justification on extent of land for the proposed project
+o category of the Entrepreneur
+o Net worth of the Company
+o Net worth of Promoters (Total of all promoters in case of more
+than one promoter)
+o Background of the Company
+o Background of the Promoters
+o Executive Summary
+• Selects “Forward to JD”
+• Signs the Application
+• Clicks Submit
+Negative Flow
+• Nodal Officer clicks on the process icon against the CAF to open the
+CAF processing form
+• Add File Noting
+• Add Executive Summary for
+Page 31
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+o Proposed Activity
+o Investment (In Rs. Crore)
+o Employment
+o Proposed Location
+o Extent of Land (In Acres)
+o Land use as per zoning regulation.
+o FAR and plot coverage as per LPA Regulations
+o Justification on extent of land for the proposed project
+o category of the Entrepreneur
+o Net worth of the Company
+o Net worth of Promoters (Total of all promoters in case of more
+than one promoter)
+o Background of the Company
+o Background of the Promoters
+o Executive Summary
+• Selects “Query Notification”
+• Enters Query remarks against
+o Company Details
+o Authorized And Promoter Details
+o Proposed Project
+o Project Finance
+o Project Requirements
+o Assistance Details
+o Supporting Documents
+o Payment
+o Application Signing
+• Signs the Application
+• Clicks Submit
+There can be positive and negative flow in Joint Director login as:
+Positive Flow
+• Joint Director clicks on the process icon against the CAF to open the
+CAF processing form
+• Add File Noting
+• Verifies executive summary against
+o Proposed Activity
+o Investment (In Rs. Crore)
+o Employment
+o Proposed Location
+o Extent of Land (In Acres)
+o Land use as per zoning regulation.
+o FAR and plot coverage as per LPA Regulations
+o Justification on extent of land for the proposed project
+o category of the Entrepreneur
+o Net worth of the Company
+o Net worth of Promoters (Total of all promoters in case of more
+than one promoter)
+Page 32
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+o Background of the Company
+o Background of the Promoters
+o Executive Summary
+• Selects “Forward to MD”
+• Signs the Application
+• Clicks Submit
+Negative Flow
+• Joint Director clicks on the process icon against the CAF to open the
+CAF processing form
+• Add File Noting
+• Verifies executive summary against
+o Proposed Activity
+o Investment (In Rs. Crore)
+o Employment
+o Proposed Location
+o Extent of Land (In Acres)
+o Land use as per zoning regulation.

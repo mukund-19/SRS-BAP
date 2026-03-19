@@ -1,0 +1,178 @@
+PAGE|14|CAF Workflow and Functional Specifications
+
+SECTION|4.2|Application Processing and Lifecycle Management
+
+FIELD|12
+NAME|withdraw_application
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|investor_only
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+
+FIELD|13
+NAME|md_approve_withdrawal
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|md_role_only
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Approve|approve
+OPTIONS|Reject|reject
+
+FIELD|14
+NAME|application_edit_request
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|if_status_submitted
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+
+FIELD|15
+NAME|md_approve_edit
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|md_role_only
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Approve|approve
+OPTIONS|Reject|reject
+
+FIELD|16
+NAME|apply_amendment
+TYPE|text
+MANDATORY|No
+GRID|6
+MAX_LENGTH|255
+PATTERN|NA
+VALIDATION|if_application_approved
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+
+FIELD|17
+NAME|expansion_modernization_diversification
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Expansion|expansion
+OPTIONS|Modernization|modernization
+OPTIONS|Diversification|diversification
+
+FIELD|18
+NAME|district_level_clearance
+TYPE|hidden
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|investment_less_than_15cr
+DEFAULT|district_processing
+READONLY|Yes
+SOURCE|MASTER: application_settings|process_type
+
+FIELD|19
+NAME|offline_application_process
+TYPE|file
+MANDATORY|No
+GRID|6
+MAX_LENGTH|NA
+PATTERN|pdf_only
+VALIDATION|md_authorized_only
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+
+FIELD|20
+NAME|ratification_status
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|committee_meeting_only
+DEFAULT|pending
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Ratified|ratified
+OPTIONS|Pending|pending
+
+FIELD|21
+NAME|onboarding_legacy_applications
+TYPE|text
+MANDATORY|No
+GRID|6
+MAX_LENGTH|255
+PATTERN|NA
+VALIDATION|pre_2013_only
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+
+FIELD|22
+NAME|appeal_process
+TYPE|textarea
+MANDATORY|No
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+
+FIELD|23
+NAME|respond_to_query
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|if_query_raised
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+
+FIELD|24
+NAME|md_cancel_application
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|unsatisfactory_performance_flag
+DEFAULT|Not specified in source
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Cancel|cancel
+OPTIONS|Retain|retain
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|Withdrawal and Edits are restricted based on current application stage (Submitted/Approved).
+RULE|Offline processing requires MD approval for PDF generation.
+RULE|Investments < 15Cr trigger mandatory District Level Workflow.
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

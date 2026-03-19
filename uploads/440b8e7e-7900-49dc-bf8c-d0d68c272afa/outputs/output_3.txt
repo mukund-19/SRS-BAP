@@ -1,0 +1,25 @@
+PAGE|1|ACRONYMS AND DEFINITIONS
+SECTION|1|LIST OF ACRONYMS
+NOTE|The following table lists common acronyms and their definitions as used in the context of this document.
+
+FIELD|1
+NAME|ACRONYM_DATA_TABLE
+TYPE|text
+MANDATORY|No
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|Yes
+SOURCE|STATIC
+
+SECTION|2|FEATURES AND USER STORIES
+NOTE|List of features and user stories in scope for CAF Approval, KUM single window system – Phase 1.
+
+RULE|All user stories must be mapped to their respective system features as defined in the technical specification.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

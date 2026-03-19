@@ -1,0 +1,107 @@
+PAGE|20|CAF Approval - Registration Details
+
+FIELD|1
+NAME|GST Number
+TYPE|text
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|15
+PATTERN|^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$
+VALIDATION|GST API validation; If API unavailable use structural regex; Encrypted storage
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+CONDITION|Display if "Do you have a GST Number?" is set to Yes
+HELP_TEXT|Enter 15-character alphanumeric GSTIN code.
+
+FIELD|1D2a
+NAME|Date of Incorporation
+TYPE|date
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Auto populated from investor registration; Editable only if Constitution of Establishment is Sole Proprietorship
+DEFAULT|Auto Populated
+READONLY|Conditional
+SOURCE|MASTER: investor_registration|incorporation_date
+
+FIELD|1D3a
+NAME|Date of Business Commencement
+TYPE|date
+MANDATORY|Conditional
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Date cannot be in the future; Date cannot be prior to Date of Incorporation
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+CONDITION|Display if "Type of Proposal" is Expansion, Diversification or Modernization
+
+FIELD|1Is4
+NAME|Startup Company
+TYPE|radio
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Yes|yes
+OPTIONS|No|no
+
+PAGE|21|Corporate Address
+
+FIELD|1A5d
+NAME|Address Line 1
+TYPE|text
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|255
+PATTERN|NA
+VALIDATION|Auto fetch from CIN API for specified company types; Manual entry otherwise
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: cin_api|address_line_1
+
+FIELD|1A6d
+NAME|Address Line 2
+TYPE|text
+MANDATORY|No
+GRID|12
+MAX_LENGTH|255
+PATTERN|NA
+VALIDATION|Auto fetch from CIN API for specified company types; Manual entry otherwise
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: cin_api|address_line_2
+
+FIELD|1C7o
+NAME|Country
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Auto fetch from CIN API for specified company types; Manual selection otherwise
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: country_master|country_code
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+RULE|GSTIN must follow standard Indian census/PAN structure.
+RULE|Address fields for registered entities (Public/Private/One Person/Section 8/LLP) must auto-fetch from CIN API.
+
+APPENDIX|B|APPLICATION STATUS FLOW
+NA
+
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+NA
+
+APPENDIX|D|SRS AUTHORING GUIDE
+NA

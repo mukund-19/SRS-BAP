@@ -1,0 +1,68 @@
+PAGE|17|CAF Application Processing and Validation
+SECTION|1|CAF Generation and Classification
+
+FIELD|1
+NAME|application_id
+TYPE|text
+MANDATORY|Auto Populated
+GRID|12
+MAX_LENGTH|20
+PATTERN|^[A-Z0-9]+-[0-9]{3}$
+VALIDATION|Generated based on Expansion, Diversification, or Modernization status.
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: CAF_MASTER|CAF_ID
+
+FIELD|2
+NAME|social_category_type
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|If all promoters belong to same category/gender, select applicable type; else default to general.
+DEFAULT|general
+READONLY|No
+SOURCE|STATIC
+
+OPTIONS|Scheduled Caste|sc
+OPTIONS|Scheduled Tribe|st
+OPTIONS|Women|women
+OPTIONS|Minorities|minorities
+OPTIONS|Backward Classes|backward_classes
+OPTIONS|Physically Handicapped|physically_handicapped
+OPTIONS|Ex-servicemen|ex_servicemen
+OPTIONS|General|general
+
+CONDITION|If any promoter category differs, system must auto-set to general.
+
+FIELD|3
+NAME|authorized_signatory_signature
+TYPE|file
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Only authorized signatory can sign.
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+SECTION|2|System Alerts and Transaction Messages
+
+RULE|Blank Mandatory Fields: If any required fields are left blank at submission, an error message will appear: "Please fill in all mandatory fields before proceeding."
+RULE|Successful Save Transactions: Upon successfully saving a section, a confirmation message will display: "[Section Name] has been saved successfully. Please click on [Section Name] to complete it."
+RULE|Successful Submit Transactions: When the form is successfully submitted, a confirmation message will appear: "Your form has been submitted successfully! Your application number is [Application Number]. Please save this for future reference."
+RULE|Failed Transactions: For errors such as incorrect mapping or validation failures, an error message will appear: "Something went wrong. Please try again later or contact support if the issue persists."
+
+SECTION|3|Approval Workflow Logic
+
+RULE|State Level Approval: If total proposed investment > 15Cr or Project Location is 'Tumakuru Machine Tool Park', routing follows State Level Approval Process.
+RULE|District Level Approval: If total proposed investment <= 15Cr, routing follows District Level Approval Process.
+RULE|MD Oversight: MD can allocate to Nodal Officer, process directly, approve edit requests, or approve withdrawal requests.
+RULE|District Oversight: Joint Director (JD) can allocate to Nodal Officer or approve edit requests.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

@@ -1,0 +1,113 @@
+PAGE|31|CAF Processing - Nodal Officer
+SECTION|1|Project Verification Details
+NOTE|Fields verified by Nodal Officer during CAF processing
+
+FIELD|1
+NAME|file_noting
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|2
+NAME|executive_summary
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|5000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|3
+NAME|query_category
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Company Details|company_details
+OPTIONS|Authorized And Promoter Details|authorized_promoter_details
+OPTIONS|Proposed Project|proposed_project
+OPTIONS|Project Finance|project_finance
+OPTIONS|Project Requirements|project_requirements
+OPTIONS|Assistance Details|assistance_details
+OPTIONS|Supporting Documents|supporting_documents
+OPTIONS|Payment|payment
+OPTIONS|Application Signing|application_signing
+
+FIELD|4
+NAME|query_remarks
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|1000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+CONDITION|Required if query_category is selected
+
+FIELD|5
+NAME|action_taken
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Forward to JD|forward_to_jd
+OPTIONS|Query Notification|query_notification
+
+PAGE|32|CAF Processing - Joint Director
+SECTION|1|JD Verification Details
+NOTE|Fields verified by Joint Director during CAF processing
+
+FIELD|6
+NAME|jd_file_noting
+TYPE|textarea
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|7
+NAME|jd_action_taken
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Forward to MD|forward_to_md
+OPTIONS|Return to Nodal|return_to_nodal
+
+RULE|Nodal Officer and Joint Director must verify all project fields (Proposed Activity, Investment, Employment, Location, Land Extent, Land Use, FAR/Plot Coverage, Land Justification, Entrepreneur Category, Net Worth details, Backgrounds) before submitting file noting.
+RULE|Application signing is mandatory upon submission of any action by Nodal Officer or Joint Director.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

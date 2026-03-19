@@ -1,0 +1,131 @@
+PAGE|25|MD_Dashboard
+SECTION|1|Dashboard_Metrics
+NOTE|Cards display aggregate counts of CAF applications with navigation to filtered list views.
+
+FIELD|1
+NAME|total_applications_card
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ReadOnly
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_all
+
+FIELD|2
+NAME|allocated_card
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ReadOnly
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_allocated_to_nodal
+
+FIELD|3
+NAME|approved_card
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ReadOnly
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_approved
+
+FIELD|4
+NAME|pending_with_me_card
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ReadOnly
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_pending_with_md
+
+FIELD|5
+NAME|pending_with_jd_card
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ReadOnly
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_pending_with_jd
+
+FIELD|6
+NAME|pending_with_dd_card
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ReadOnly
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_pending_with_dd
+
+FIELD|7
+NAME|pending_with_investor_card
+TYPE|number
+MANDATORY|Auto Calculated
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|ReadOnly
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: caf_applications|status_reverted_to_investor
+
+PAGE|26|Application_Detail_View
+SECTION|2|Officer_Action_Controls
+NOTE|Tabs available in Detailed View: Application Summary, Documents, File Noting, Executive Summary, Officer Action.
+
+FIELD|8
+NAME|md_action_list_view
+TYPE|select
+MANDATORY|No
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|View CAF Application|view_caf_application
+OPTIONS|Process CAF Application|process_caf_application
+OPTIONS|Pull to login|pull_to_login
+OPTIONS|Process Offline|process_offline
+CONDITION|Status equals Submitted
+
+FIELD|9
+NAME|md_action_detailed_view
+TYPE|select
+MANDATORY|No
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+OPTIONS|Pull to Login|pull_to_login
+OPTIONS|Allocate to Nodal Officer|allocate_to_nodal_officer
+CONDITION|Status equals Submitted
+
+RULE|Action links in List View must appear on the right side of each application row.
+RULE|Detailed View actions must be contained within the Officer Action tab.
+
+APPENDIX|A|GLOBAL BUSINESS RULES|NA
+APPENDIX|B|APPLICATION STATUS FLOW|NA
+APPENDIX|C|DOCUMENT UPLOAD FORMAT|NA
+APPENDIX|D|SRS AUTHORING GUIDE|NA

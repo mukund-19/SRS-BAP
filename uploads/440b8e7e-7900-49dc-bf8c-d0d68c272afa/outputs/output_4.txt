@@ -1,0 +1,77 @@
+PAGE|9|CAF Approval Functional Specification
+
+SECTION|4.1|Business Requirements
+
+FIELD|4.1.1
+NAME|CAF_Form_Type
+TYPE|select
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: CAF_MASTERS|form_type
+OPTIONS|New Industrial Unit|new_industrial_unit
+OPTIONS|Existing Industrial Unit|existing_industrial_unit
+
+FIELD|4.1.2
+NAME|Proposed_Investment_Amount
+TYPE|number
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|20
+PATTERN|^\d+(\.\d{1,2})?$
+VALIDATION|Min: 0
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: CAF_DATA|investment_amount
+
+FIELD|4.1.3
+NAME|Approval_Authority_Logic
+TYPE|hidden
+MANDATORY|Auto Calculated
+GRID|NA
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|Yes
+SOURCE|NA
+
+RULE|If Proposed_Investment_Amount > 150000000 (15Cr) then Authority = State Level Committee (SLSWCC/HLSWCC)
+RULE|If Proposed_Investment_Amount <= 150000000 (15Cr) then Authority = District Level Committee
+
+FIELD|4.1.4
+NAME|Investor_Amendment_Request
+TYPE|textarea
+MANDATORY|No
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: CAF_AMENDMENTS|request_details
+
+FIELD|4.1.5
+NAME|Appeal_Submission
+TYPE|textarea
+MANDATORY|No
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|Conditional on Application_Status == 'Rejected'
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: CAF_APPEALS|appeal_reason
+
+CONDITION|Proposed_Investment_Amount > 150000000|Process via State Level Officials and Committee
+CONDITION|Proposed_Investment_Amount <= 150000000|Process via District Level Officials and Committee
+CONDITION|Investor_Amendment_Request != null|Process via previously approved committee
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

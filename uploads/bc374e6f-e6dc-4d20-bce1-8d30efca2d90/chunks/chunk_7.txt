@@ -1,0 +1,30 @@
+8. KIADB Workflow: KIADB specific Application processing by investor post GO Upload
+9. Responding to Query/Notification: The Investor will be able to respond to the
+Query/Notification raised by the nodal officer
+Page 15
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+CAF Form
+Use Case ID KUM_ FSD_CAF_001
+Module Name CAF
+Use Case Name Investors fill out and submit the CAF form for setting up new or modifying
+existing industrial units.
+Primary Usage Combined Application Form (CAF), designed for establishing new industrial
+units across various districts and zones of Karnataka, as well as for the
+expansion, diversification, and modernization of existing industrial units in the
+state.
+Actors Investors (New & Existing Industrial Unit )
+Pre-Conditions ► Investor should be registered on Karnataka Single Window portal or
+National Single Window Portal (NSWS)
+► Investor submitting the CAF Approval should have registered and valid
+Digital Signature certificate (DSC)
+Dependencies None
+Trigger After logging in, the investor will select "Combined Application Form (CAF)"
+from the menu bar on the landing page.
+Basic Flow Investor wants to set up a New industrial unit or want to apply for
+Expansion, Diversification and Modernization will follow below step by
+step process to fill and submit the Combined Application Form
+► Investor will select New/Existing from the two radio buttons to confirm if
+the application is being submitted for new industrial unit or for existing
+industrial unit.

@@ -1,0 +1,50 @@
+of Karnataka
+► Pull to Login
+• The MD clicks the process icon next to the CAF to access the
+application details along with its timeline.
+• The MD transfers the application to his login by selecting “Pull to
+Login.”
+• The MD enters the File Noting.
+• The MD provides the Executive Summary.
+• The MD approves the application for the meeting.
+► Approve CAF Edit
+• The MD selects the process icon next to the CAF to review the
+application details along with its timeline.
+• The MD reviews the justification for the CAF edit and approves the
+changes.
+• If the justification is deemed insufficient, the MD will assign
+the CAF to the Nodal Officer.
+► Approve Application Withdrawal
+• The MD clicks the process icon next to the CAF to access the
+application details along with its timeline.
+• The MD reviews the justification for the CAF withdrawal and
+approves the request by uploading the order copy.
+• If the justification is considered inadequate, the MD will reject the
+withdrawal request.
+► Process Offline
+• The MD clicks on the “Process Offline” icon from the CAF list.
+• The MD provides remarks for taking the CAF application offline.
+• The MD downloads the PDF copy for physical file movement.
+• The MD obtains offline approval for the CAF application.
+• The MD adds the CAF to the meeting agenda.
+• The MD gets the CAF ratified during the meeting by uploading
+the Government Order (GO) and the actual allotment details.
+► Approve Onboarding
+• The MD clicks the process icon next to the CAF to view the
+application details along with the application timeline.
+• If the application is in the onboarding stage, the MD verifies
+the CAF details against the offline CAF.
+• The MD approves the CAF if the details are found to be accurate.
+• If the CAF is deemed incorrect, the MD approves the CAF edit, and
+the application is sent back to the investor for revisions.
+► Approve for Meeting
+• The MD clicks the process icon next to the CAF to view the
+application details along with the application timeline.
+Page 29
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+• The MD reviews the file noting and executive summary provided by
+the JD.
+• The MD selects the “Approve for Meeting” option.
+• The MD clicks on Submit.

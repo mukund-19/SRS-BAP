@@ -1,0 +1,104 @@
+PAGE|9|CAF Approval Workflow
+SECTION|4.1|Business Requirements
+
+FIELD|4.3.1
+NAME|caf_combined_application_form
+TYPE|file
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|File upload for combined application form
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|4.3.2
+NAME|investment_value_check
+TYPE|number
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|15
+PATTERN|NA
+VALIDATION|Greater than 0
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+CONDITION|If investment_value_check > 150000000 then route to state_level_committee
+
+FIELD|4.3.3
+NAME|amendment_request
+TYPE|textarea
+MANDATORY|No
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|4.3.5
+NAME|district_level_workflow_trigger
+TYPE|hidden
+MANDATORY|Auto Populated
+GRID|NA
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|Yes
+SOURCE|STATIC
+
+CONDITION|If investment_value_check <= 150000000 then route to district_level_committee
+
+FIELD|4.3.6
+NAME|appeal_submission
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|Required if application status is rejected
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+FIELD|4.3.7
+NAME|appeal_workflow_trigger
+TYPE|hidden
+MANDATORY|Auto Populated
+GRID|NA
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|Yes
+SOURCE|STATIC
+
+CONDITION|If appeal_submission is submitted then route to higher_level_committee
+
+FIELD|4.1.1
+NAME|nodal_officer_assignment
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: internal_users|nodal_officers
+
+OPTIONS|Forward to Joint Director|forward_to_jd
+OPTIONS|Forward to Managing Director|forward_to_md
+
+RULE|Rule 4.3.2: Applications exceeding 15Cr must be routed to State Level committee.
+RULE|Rule 4.3.5: Applications below 15Cr must be routed to District Level committee.
+RULE|Rule 4.3.4: Amendments must be processed by the same committee that handled the initial approval.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

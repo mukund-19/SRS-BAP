@@ -1,0 +1,67 @@
+PAGE|17|CAF Approval Process
+SECTION|1|Application Identification and Classification
+NOTE|No payment is required for transitioning offline applications to online format.
+
+FIELD|1
+NAME|application_id
+TYPE|text
+MANDATORY|Auto Generated
+GRID|12
+MAX_LENGTH|20
+PATTERN|[A-Z0-9]+-[0-9]{3}
+VALIDATION|Format: [CAFID]-[3-digit running number] for Expansion, Diversification, and Modernization
+DEFAULT|NA
+READONLY|Yes
+SOURCE|MASTER: CAF_MASTER|application_id
+
+FIELD|2
+NAME|social_category_type
+TYPE|select
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|If all promoters belong to same category/gender then set value; otherwise set to General
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+OPTIONS|Scheduled Caste|sc
+OPTIONS|Scheduled Tribe|st
+OPTIONS|Women|women
+OPTIONS|Minorities|minorities
+OPTIONS|Backward Classes|backward_classes
+OPTIONS|Physically Handicapped|physically_handicapped
+OPTIONS|Ex-servicemen|ex_servicemen
+OPTIONS|General|general
+
+FIELD|3
+NAME|authorized_signatory
+TYPE|text
+MANDATORY|Yes
+GRID|6
+MAX_LENGTH|100
+PATTERN|NA
+VALIDATION|Must be the registered authorized signatory
+DEFAULT|NA
+READONLY|No
+SOURCE|MASTER: USER_PROFILE|signatory_name
+
+SECTION|2|System Messages and Validation
+NOTE|System alerts and transactional confirmations
+
+RULE|Blank Mandatory Fields: If any required fields are left blank at submission, show error: "Please fill in all mandatory fields before proceeding."
+RULE|Successful Save: Show confirmation: "[Section Name] has been saved successfully. Please click on [Section Name] to complete it."
+RULE|Successful Submit: Show confirmation: "Your form has been submitted successfully! Your application number is [Application Number]. Please save this for future reference."
+RULE|Failed Transactions: Show error: "Something went wrong. Please try again later or contact support if the issue persists."
+
+SECTION|3|Approval Workflow Conditions
+RULE|State Level Approval: If total_investment > 150000000 OR project_location == "tumakuru_machine_tool_park"
+RULE|District Level Approval: If total_investment <= 150000000
+RULE|MD Authority: MD can allocate to Nodal Officer, process directly, approve edit requests, or approve withdrawal requests.
+RULE|JD Authority: JD (District Level) can allocate to Nodal Officer or approve edit requests.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE

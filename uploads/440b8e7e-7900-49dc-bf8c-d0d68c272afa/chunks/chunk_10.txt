@@ -1,0 +1,86 @@
+► The JD will be able to approve CAF withdrawals of the investor if the
+justification is satisfactory.
+Assumptions None
+Issues None
+Page 18
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Field Description
+Sl. Data field Type Data Mandatory Description
+No. Type
+Section: Company Details
+1 N. ew / Existing Radio Radio Yes Default Value will be New.
+Offline
+Tool Tips: Existing Offline – Industrial unit
+already in operation but not registered on
+Single Window Portal
+2T.y p e of Dropdown Master Yes Drop Down Value
+Proposal ► New Project
+► Expansion
+► Diversification
+► Modernization
+►Closure
+On selection of Expansion,
+Diversification and Modernization
+system will prompt with message “For
+an application to be eligible for
+expansion, diversification or
+modernization the investment in VFA
+should be at least 25% more than the
+previous investment in VFA,
+Alternatively, you may apply for an
+3. amendment”
+CAF Id Dropdown Master Conditionally ► This field will be displayed if the “Type
+of Proposal” is Expansion,
+Diversification and Modernization
+► This will list all the approved CAF ID
+against the registered PA
+► When an approved CAF ID is
+selected from the dropdown list, the
+data associated with that CAF will
+automatically populate the new CAF
+4. Textbox Read Auto ► Cfoormm.pany and Unit Name will get auto
+Name of the only Populated populated from investor registration
+Company/Unit details and shall be non-editable
+/Trust ► Store as plain text, with encryption at
+rest as per DPIIT Guidelines, BRAP
+5P.r im ary Dropdown Master Yes ► Manufacturing
+Activity of ► Service
+Project
+6C.o n stitution of Textbox Read Auto Constitution of the Establishment will get
+the only Populated auto populated from investor registration
+Establishment details and shall be non-editable
+Page 19
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+Sl. Data field Type Data Mandatory Description
+No. Type
+7P.A N /Compan Textbox Read Auto ► PAN will get auto populated from
+y PAN No only Populated investor registration details and shall
+be non-editable
+► Store as encrypted at rest and in
+transit. Mask during display (e.g., last
+4 characters visible) as per IT Act
+2000, DPIIT Guidelines
+8C.o rp orate Textbox Varchar Conditionally ► Will available for entry if the
+Identification “Constitution of the Establishment” Is
+Number (CIN) ► Public Limited Company
+► Private Limited Company
+► One person Company
+► Section 8 Company
+► LLP
+CIN will be authenticated from CIN API.
+Store as plain text, ensure encryption at
+rest and access control as per
+Companies Act, DPIIT Guidelines
+9L.im i ted Textbox Varchar Conditionally Will be available for entry if the
+Liability “Constitution of the Establishment is LLP”
+Partnership
+Identification
+Number LLPIN will be authenticated from CIN API
+(LLPIN)
+1D0o. y ou have Radio Yes/No Yes
+GST Number
+1G1S.

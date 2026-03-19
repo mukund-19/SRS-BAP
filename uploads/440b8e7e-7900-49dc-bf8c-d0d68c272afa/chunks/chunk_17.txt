@@ -1,0 +1,62 @@
+► Create Meeting
+• The MD creates meeting of type “LAC”, “SLSWCC”, “HSSWCC”
+• The MD opens the Meeting detail
+• The MD sees a filtered list of application eligible for meeting type
+• The MD checks the checkbox against the application
+• Clicks add to meeting button
+• The investor gets the email invitation for the interview
+► Create Meeting Agenda
+• The MD clicks on download Agenda from the list of meeting
+• The System generate agenda for the meeting with details of CAF
+added in the meeting
+• The agenda is placed in the committee meeting
+▪
+► Upload Proceeding
+• After the CAF application is placed in the committee meeting the MD
+uploads the proceeding for the CAF application
+• The MD selects the “Approve” or “Reject” or “Defer” in action
+dropdown
+• The MD Enters proceeding details
+• Clicks on “Submit and Create GO” Button
+• Server signed GO is generated
+► GO Upload
+• After the CAF Proceeding is uploaded the MD will upload the GO for
+the application
+• In case the land type is KIADB the demand for the 30% of KIADB
+land allotment will be automatically generated depending on the
+tentative value of land and the social category of the enterprise
+• Email of the demand will be sent to the Investor
+• Demand details will be pushed to KIADB
+► Approval of query raised by the DD
+• The MD will be able to view the list of query request raised by the DD
+and forwarded by JD
+• On clicking the link, a list of Query Requests from DD will be
+displayed with the option to “Approve” or “Reject”
+• On selecting the “Approve“ option, the query will be sent to the
+Investor so that the query raised by DD can be addressed
+• On selecting “Reject” the application will be returned to the Nodal
+Officer
+Page 30
+Functional Specification for CAF Approval, KUM single window system – Phase 1, Final Version 1.0
+
+Prepared for Karnataka Udyog Mitra, Govt. of Karnataka
+► Cancel Application
+• The MD will have the option to Cancel an already approved CAF
+Application by uploading an order copy
+• The MD clicks in the process icon against the approved CAF to view
+the application details along with the application timeline
+• He Selects the “Cancel Application” from the action dropdown
+• Uploads the Order Copy
+• Submits the Application
+There can be multiple scenarios of Nodal Officer login as:
+► View CAF
+• Nodal Officer clicks on the eye icon against the CAF to view the CAF
+► Process CAF
+There can be positive flow as well as negative flow as below
+Positive Flow
+• Nodal Officer clicks on the process icon against the CAF to open the
+CAF processing form
+• Add File Noting
+• Add “Executive Summary” for
+o Proposed Activity
+o Investment (In Rs.

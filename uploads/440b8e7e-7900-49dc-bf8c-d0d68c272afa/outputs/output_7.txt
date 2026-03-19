@@ -1,0 +1,59 @@
+PAGE|15|CAF Form
+SECTION|1|CAF Application Submission
+NOTE|KUM_FSD_CAF_001 - Investors fill out and submit the CAF form for setting up new or modifying existing industrial units.
+
+FIELD|1
+NAME|application_type
+TYPE|radio
+MANDATORY|Yes
+GRID|12
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|Required
+DEFAULT|NA
+READONLY|No
+SOURCE|STATIC
+
+OPTIONS|New Industrial Unit|new_industrial_unit
+OPTIONS|Existing Industrial Unit|existing_industrial_unit
+
+CONDITION|NA
+HELP_TEXT|Select if the application is for a new industrial unit or an existing one (expansion, diversification, or modernization).
+
+RULE|Investor must be registered on Karnataka Single Window portal or National Single Window Portal (NSWS) prior to submission.
+RULE|Investor must possess a valid Digital Signature certificate (DSC) for form submission.
+
+FIELD|2
+NAME|kiadb_workflow_processing
+TYPE|hidden
+MANDATORY|Auto Populated
+GRID|NA
+MAX_LENGTH|NA
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|Yes
+SOURCE|NA
+
+CONDITION|Triggered post GO Upload.
+HELP_TEXT|KIADB specific application processing workflow.
+
+FIELD|3
+NAME|respond_to_query
+TYPE|textarea
+MANDATORY|Conditional
+GRID|12
+MAX_LENGTH|2000
+PATTERN|NA
+VALIDATION|NA
+DEFAULT|NA
+READONLY|No
+SOURCE|NA
+
+CONDITION|Applicable when Query/Notification is raised by the nodal officer.
+HELP_TEXT|Allows the investor to respond to queries or notifications raised by the nodal officer.
+
+APPENDIX|A|GLOBAL BUSINESS RULES
+APPENDIX|B|APPLICATION STATUS FLOW
+APPENDIX|C|DOCUMENT UPLOAD FORMAT
+APPENDIX|D|SRS AUTHORING GUIDE
